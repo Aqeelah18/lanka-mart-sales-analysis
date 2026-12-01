@@ -1,0 +1,1501 @@
+Order ID,Order Date,Branch,Category,Product,Unit Price (LKR),Quantity,Discount %,Payment Method,Customer Type
+LM-00001,2026-01-01,Negombo,Groceries,Sugar 1kg,330,1,0.1,Cash,Member
+LM-00002,2026-01-01,Negombo,Fresh Produce,Bananas 1kg,350,1,0,QR Pay,Walk-in
+LM-00003,2026-01-01,Jaffna,Household,Dish Wash Liquid 500ml,420,1,0.05,Online,Member
+LM-00004,2026-01-01,Colombo,Groceries,Dhal 1kg,420,1,0,Card,Walk-in
+LM-00005,2026-01-01,Colombo,Groceries,Wheat Flour 1kg,290,1,0.05,Online,Member
+LM-00006,2026-01-01,Kandy,Groceries,Sugar 1kg,330,3,0,Cash,Walk-in
+LM-00007,2026-01-01,Kandy,Beverages,Bottled Water 1.5L,150,2,0,Cash,Member
+LM-00008,2026-01-01,Colombo,Household,Tissue Pack,520,4,0,QR Pay,Member
+LM-00009,2026-01-01,Galle,Groceries,Dhal 1kg,420,1,0,Cash,Walk-in
+LM-00010,2026-01-01,Negombo,Fresh Produce,Tomatoes 500g,280,1,0,Cash,Member
+LM-00011,2026-01-01,Colombo,Groceries,Dhal 1kg,420,3,0,Cash,Walk-in
+LM-00012,2026-01-02,Galle,Fresh Produce,Bananas 1kg,350,4,0,Cash,Walk-in
+LM-00013,2026-01-03,Galle,Household,Laundry Detergent 1kg,690,1,0,Card,Walk-in
+LM-00014,2026-01-03,Jaffna,Household,Tissue Pack,520,1,0,Card,Walk-in
+LM-00015,2026-01-04,Colombo,Fresh Produce,Carrots 500g,230,2,0,Card,Walk-in
+LM-00016,2026-01-04,Jaffna,Beverages,Soft Drink 1.5L,360,1,0.05,QR Pay,Member
+LM-00017,2026-01-04,Galle,Groceries,Sugar 1kg,330,1,0.05,Cash,Member
+LM-00018,2026-01-04,Jaffna,Household,Laundry Detergent 1kg,690,2,0.05,Card,Member
+LM-00019,2026-01-04,Negombo,Groceries,Sugar 1kg,330,2,0,Online,Member
+LM-00020,2026-01-04,Colombo,Groceries,Samba Rice 5kg,1450,1,0,Card,Walk-in
+LM-00021,2026-01-04,Colombo,Fresh Produce,Eggs (10 pack),620,1,0,QR Pay,Walk-in
+LM-00022,2026-01-04,Negombo,Groceries,Sugar 1kg,330,2,0,QR Pay,Walk-in
+LM-00023,2026-01-05,Jaffna,Beverages,Milk Powder 400g,1150,1,0.1,Card,Member
+LM-00024,2026-01-05,Kandy,Fresh Produce,Eggs (10 pack),620,1,0,Card,Walk-in
+LM-00025,2026-01-05,Colombo,Groceries,Dhal 1kg,420,2,0,Cash,Walk-in
+LM-00026,2026-01-05,Colombo,Groceries,Coconut Oil 750ml,980,2,0,Cash,Walk-in
+LM-00027,2026-01-06,Colombo,Fresh Produce,Eggs (10 pack),620,1,0,Card,Member
+LM-00028,2026-01-06,Galle,Groceries,Wheat Flour 1kg,290,2,0,Card,Walk-in
+LM-00029,2026-01-06,Negombo,Beverages,Soft Drink 1.5L,360,1,0,Card,Walk-in
+LM-00030,2026-01-06,Jaffna,Groceries,Samba Rice 5kg,1450,3,0,Cash,Walk-in
+LM-00031,2026-01-06,Kandy,Fresh Produce,Eggs (10 pack),620,5,0,Cash,Walk-in
+LM-00032,2026-01-06,Colombo,Fresh Produce,Tomatoes 500g,280,2,0.05,Cash,Member
+LM-00033,2026-01-07,Colombo,Beverages,Ceylon Tea 400g,780,2,0.1,Cash,Walk-in
+LM-00034,2026-01-07,Kandy,Groceries,Wheat Flour 1kg,290,2,0,Cash,Walk-in
+LM-00035,2026-01-07,Negombo,Personal Care,Soap Bar,130,1,0,Cash,Walk-in
+LM-00036,2026-01-07,Kandy,Groceries,Sugar 1kg,330,1,0,Cash,Member
+LM-00037,2026-01-07,Jaffna,Fresh Produce,Tomatoes 500g,280,4,0.05,Cash,Member
+LM-00038,2026-01-07,Kandy,Beverages,Bottled Water 1.5L,150,1,0,Cash,Walk-in
+LM-00039,2026-01-07,Kandy,Beverages,Bottled Water 1.5L,150,1,0,Cash,Member
+LM-00040,2026-01-08,Colombo,Beverages,Soft Drink 1.5L,360,5,0,QR Pay,Walk-in
+LM-00041,2026-01-08,Colombo,Groceries,Samba Rice 5kg,1450,4,0,QR Pay,Walk-in
+LM-00042,2026-01-08,Negombo,Personal Care,Soap Bar,130,5,0,Cash,Walk-in
+LM-00043,2026-01-08,Galle,Personal Care,Soap Bar,130,1,0.05,Card,Walk-in
+LM-00044,2026-01-09,Galle,Fresh Produce,Tomatoes 500g,280,1,0,QR Pay,Walk-in
+LM-00045,2026-01-09,Galle,Groceries,Dhal 1kg,420,2,0,QR Pay,Walk-in
+LM-00046,2026-01-09,Negombo,Household,Laundry Detergent 1kg,690,3,0,Online,Walk-in
+LM-00047,2026-01-09,Colombo,Beverages,Soft Drink 1.5L,360,4,0,QR Pay,Member
+LM-00048,2026-01-09,Kandy,Fresh Produce,Carrots 500g,230,1,0.05,Card,Member
+LM-00049,2026-01-09,Colombo,Groceries,Wheat Flour 1kg,290,1,0.1,QR Pay,Member
+LM-00050,2026-01-10,Colombo,Fresh Produce,Eggs (10 pack),620,1,0,QR Pay,Walk-in
+LM-00051,2026-01-10,Colombo,Household,Laundry Detergent 1kg,690,1,0.05,Online,Walk-in
+LM-00052,2026-01-10,Negombo,Groceries,Coconut Oil 750ml,980,2,0,QR Pay,Walk-in
+LM-00053,2026-01-10,Negombo,Beverages,Bottled Water 1.5L,150,3,0,Card,Walk-in
+LM-00054,2026-01-10,Colombo,Groceries,Samba Rice 5kg,1450,2,0.1,Cash,Member
+LM-00055,2026-01-10,Negombo,Personal Care,Soap Bar,130,1,0.05,Card,Walk-in
+LM-00056,2026-01-10,Colombo,Personal Care,Toothpaste 120g,380,1,0,Card,Walk-in
+LM-00057,2026-01-10,Colombo,Fresh Produce,Bananas 1kg,350,1,0,Cash,Walk-in
+LM-00058,2026-01-10,Negombo,Fresh Produce,Bananas 1kg,350,2,0,Cash,Member
+LM-00059,2026-01-10,Colombo,Groceries,Wheat Flour 1kg,290,4,0,QR Pay,Walk-in
+LM-00060,2026-01-11,Galle,Beverages,Bottled Water 1.5L,150,1,0.1,Cash,Member
+LM-00061,2026-01-11,Galle,Personal Care,Soap Bar,130,4,0,Cash,Walk-in
+LM-00062,2026-01-11,Jaffna,Beverages,Bottled Water 1.5L,150,1,0.05,Cash,Walk-in
+LM-00063,2026-01-11,Kandy,Fresh Produce,Tomatoes 500g,280,4,0.05,Card,Walk-in
+LM-00064,2026-01-11,Jaffna,Groceries,Samba Rice 5kg,1450,1,0,Cash,Walk-in
+LM-00065,2026-01-11,Kandy,Personal Care,Toothpaste 120g,380,1,0.05,Online,Member
+LM-00066,2026-01-11,Negombo,Beverages,Ceylon Tea 400g,780,2,0,Cash,Walk-in
+LM-00067,2026-01-11,Negombo,Beverages,Bottled Water 1.5L,150,1,0,Card,Walk-in
+LM-00068,2026-01-11,Galle,Fresh Produce,Bananas 1kg,350,1,0.05,Card,Walk-in
+LM-00069,2026-01-12,Jaffna,Fresh Produce,Eggs (10 pack),620,1,0.05,Cash,Walk-in
+LM-00070,2026-01-12,Kandy,Beverages,Bottled Water 1.5L,150,1,0.1,Card,Member
+LM-00071,2026-01-12,Kandy,Groceries,Dhal 1kg,420,4,0,Card,Walk-in
+LM-00072,2026-01-12,Galle,Fresh Produce,Tomatoes 500g,280,1,0,Cash,Member
+LM-00073,2026-01-13,Kandy,Groceries,Coconut Oil 750ml,980,1,0,Cash,Walk-in
+LM-00074,2026-01-13,Colombo,Fresh Produce,Tomatoes 500g,280,6,0,Cash,Walk-in
+LM-00075,2026-01-13,Kandy,Fresh Produce,Bananas 1kg,350,1,0,Cash,Walk-in
+LM-00076,2026-01-13,Colombo,Beverages,Bottled Water 1.5L,150,1,0.1,Card,Walk-in
+LM-00077,2026-01-14,Kandy,Household,Laundry Detergent 1kg,690,2,0.05,Cash,Walk-in
+LM-00078,2026-01-14,Galle,Household,Tissue Pack,520,2,0.05,QR Pay,Member
+LM-00079,2026-01-14,Jaffna,Beverages,Soft Drink 1.5L,360,1,0,Online,Walk-in
+LM-00080,2026-01-15,Kandy,Fresh Produce,Carrots 500g,230,2,0,Cash,Member
+LM-00081,2026-01-15,Negombo,Groceries,Wheat Flour 1kg,290,1,0.1,Card,Member
+LM-00082,2026-01-15,Colombo,Personal Care,Soap Bar,130,1,0,QR Pay,Member
+LM-00083,2026-01-15,Colombo,Fresh Produce,Eggs (10 pack),620,1,0,Card,Walk-in
+LM-00084,2026-01-16,Kandy,Fresh Produce,Eggs (10 pack),620,3,0,Card,Walk-in
+LM-00085,2026-01-17,Kandy,Fresh Produce,Eggs (10 pack),620,1,0,Cash,Walk-in
+LM-00086,2026-01-17,Colombo,Groceries,Samba Rice 5kg,1450,2,0.05,Cash,Member
+LM-00087,2026-01-17,Colombo,Household,Dish Wash Liquid 500ml,420,1,0.05,QR Pay,Walk-in
+LM-00088,2026-01-17,Colombo,Fresh Produce,Bananas 1kg,350,1,0,Card,Walk-in
+LM-00089,2026-01-17,Colombo,Groceries,Sugar 1kg,330,2,0,Cash,Member
+LM-00090,2026-01-17,Kandy,Groceries,Sugar 1kg,330,1,0.05,Cash,Member
+LM-00091,2026-01-18,Galle,Groceries,Dhal 1kg,420,3,0,Card,Member
+LM-00092,2026-01-18,Negombo,Groceries,Coconut Oil 750ml,980,3,0.05,Card,Member
+LM-00093,2026-01-18,Kandy,Household,Laundry Detergent 1kg,690,2,0.1,Card,Member
+LM-00094,2026-01-18,Kandy,Personal Care,Shampoo 180ml,650,1,0.05,Card,Member
+LM-00095,2026-01-18,Colombo,Personal Care,Soap Bar,130,2,0,Cash,Walk-in
+LM-00096,2026-01-18,Galle,Groceries,Dhal 1kg,420,1,0,Card,Walk-in
+LM-00097,2026-01-19,Kandy,Personal Care,Shampoo 180ml,650,1,0,Card,Walk-in
+LM-00098,2026-01-19,Kandy,Groceries,Sugar 1kg,330,1,0,Card,Walk-in
+LM-00099,2026-01-19,Galle,Household,Dish Wash Liquid 500ml,420,1,0,Card,Walk-in
+LM-00100,2026-01-19,Negombo,Beverages,Soft Drink 1.5L,360,1,0.05,Card,Walk-in
+LM-00101,2026-01-20,Kandy,Personal Care,Toothpaste 120g,380,1,0,Cash,Walk-in
+LM-00102,2026-01-20,Negombo,Groceries,Coconut Oil 750ml,980,1,0,Cash,Walk-in
+LM-00103,2026-01-20,Colombo,Fresh Produce,Bananas 1kg,350,3,0,Cash,Walk-in
+LM-00104,2026-01-20,Jaffna,Groceries,Sugar 1kg,330,1,0.1,Cash,Member
+LM-00105,2026-01-20,Colombo,Household,Dish Wash Liquid 500ml,420,6,0.05,Card,Walk-in
+LM-00106,2026-01-20,Colombo,Groceries,Dhal 1kg,420,1,0,Cash,Member
+LM-00107,2026-01-21,Colombo,Beverages,Bottled Water 1.5L,150,3,0.05,Card,Member
+LM-00108,2026-01-21,Colombo,Fresh Produce,Tomatoes 500g,280,1,0,Cash,Member
+LM-00109,2026-01-21,Galle,Groceries,Wheat Flour 1kg,290,1,0.05,Card,Member
+LM-00110,2026-01-22,Kandy,Personal Care,Shampoo 180ml,650,3,0,Cash,Member
+LM-00111,2026-01-22,Kandy,Groceries,Samba Rice 5kg,1450,2,0,Cash,Member
+LM-00112,2026-01-22,Colombo,Groceries,Samba Rice 5kg,1450,1,0,Cash,Member
+LM-00113,2026-01-22,Colombo,Beverages,Milk Powder 400g,1150,1,0.05,Card,Member
+LM-00114,2026-01-23,Kandy,Household,Tissue Pack,520,2,0.05,QR Pay,Member
+LM-00115,2026-01-23,Galle,Groceries,Wheat Flour 1kg,290,1,0.1,Cash,Walk-in
+LM-00116,2026-01-23,Colombo,Personal Care,Soap Bar,130,2,0.05,Cash,Walk-in
+LM-00117,2026-01-24,Negombo,Groceries,Wheat Flour 1kg,290,3,0.05,Card,Member
+LM-00118,2026-01-24,Galle,Beverages,Soft Drink 1.5L,360,1,0.05,Cash,Walk-in
+LM-00119,2026-01-24,Galle,Groceries,Sugar 1kg,330,2,0.05,Card,Walk-in
+LM-00120,2026-01-24,Negombo,Household,Laundry Detergent 1kg,690,2,0.05,Cash,Member
+LM-00121,2026-01-24,Colombo,Groceries,Wheat Flour 1kg,290,1,0.1,QR Pay,Member
+LM-00122,2026-01-24,Kandy,Fresh Produce,Eggs (10 pack),620,3,0,Card,Walk-in
+LM-00123,2026-01-24,Negombo,Beverages,Soft Drink 1.5L,360,1,0.1,Cash,Walk-in
+LM-00124,2026-01-25,Galle,Household,Tissue Pack,520,2,0.05,Card,Walk-in
+LM-00125,2026-01-25,Jaffna,Beverages,Soft Drink 1.5L,360,1,0.05,Cash,Member
+LM-00126,2026-01-25,Kandy,Beverages,Soft Drink 1.5L,360,5,0,Cash,Walk-in
+LM-00127,2026-01-26,Colombo,Groceries,Sugar 1kg,330,1,0,Card,Walk-in
+LM-00128,2026-01-26,Jaffna,Groceries,Dhal 1kg,420,3,0,Card,Walk-in
+LM-00129,2026-01-26,Kandy,Beverages,Bottled Water 1.5L,150,4,0.1,QR Pay,Member
+LM-00130,2026-01-26,Kandy,Groceries,Dhal 1kg,420,4,0.1,Card,Member
+LM-00131,2026-01-26,Negombo,Fresh Produce,Tomatoes 500g,280,3,0.1,Card,Member
+LM-00132,2026-01-27,Negombo,Groceries,Samba Rice 5kg,1450,2,0.05,Cash,Member
+LM-00133,2026-01-27,Kandy,Groceries,Sugar 1kg,330,1,0.05,Cash,Walk-in
+LM-00134,2026-01-27,Colombo,Beverages,Milk Powder 400g,1150,1,0,QR Pay,Walk-in
+LM-00135,2026-01-28,Galle,Fresh Produce,Tomatoes 500g,280,2,0,Card,Member
+LM-00136,2026-01-28,Galle,Groceries,Samba Rice 5kg,1450,1,0,Cash,Walk-in
+LM-00137,2026-01-28,Negombo,Household,Laundry Detergent 1kg,690,1,0,Cash,Walk-in
+LM-00138,2026-01-28,Kandy,Fresh Produce,Tomatoes 500g,280,1,0.05,Card,Walk-in
+LM-00139,2026-01-29,Colombo,Groceries,Sugar 1kg,330,2,0,Cash,Walk-in
+LM-00140,2026-01-29,Galle,Groceries,Coconut Oil 750ml,980,2,0.05,Card,Walk-in
+LM-00141,2026-01-29,Colombo,Fresh Produce,Bananas 1kg,350,2,0.05,Cash,Member
+LM-00142,2026-01-29,Galle,Beverages,Milk Powder 400g,1150,1,0.1,Cash,Member
+LM-00143,2026-01-29,Jaffna,Fresh Produce,Eggs (10 pack),620,1,0,Cash,Walk-in
+LM-00144,2026-01-29,Negombo,Beverages,Milk Powder 400g,1150,1,0,Cash,Member
+LM-00145,2026-01-29,Colombo,Fresh Produce,Tomatoes 500g,280,1,0,Cash,Member
+LM-00146,2026-01-29,Colombo,Beverages,Milk Powder 400g,1150,2,0,Online,Walk-in
+LM-00147,2026-01-30,Galle,Groceries,Wheat Flour 1kg,290,1,0,Card,Walk-in
+LM-00148,2026-01-30,Kandy,Beverages,Soft Drink 1.5L,360,2,0,Cash,Member
+LM-00149,2026-01-30,Negombo,Fresh Produce,Bananas 1kg,350,2,0,Cash,Walk-in
+LM-00150,2026-01-30,Kandy,Beverages,Bottled Water 1.5L,150,1,0.05,Card,Walk-in
+LM-00151,2026-01-31,Galle,Fresh Produce,Eggs (10 pack),620,1,0,Cash,Member
+LM-00152,2026-01-31,Negombo,Groceries,Wheat Flour 1kg,290,2,0.05,QR Pay,Member
+LM-00153,2026-01-31,Kandy,Household,Tissue Pack,520,3,0,Cash,Walk-in
+LM-00154,2026-02-01,Colombo,Personal Care,Toothpaste 120g,380,2,0.1,Card,Walk-in
+LM-00155,2026-02-01,Colombo,Personal Care,Shampoo 180ml,650,3,0,QR Pay,Member
+LM-00156,2026-02-01,Kandy,Personal Care,Soap Bar,130,1,0.1,QR Pay,Member
+LM-00157,2026-02-01,Galle,Groceries,Samba Rice 5kg,1450,2,0.05,Card,Member
+LM-00158,2026-02-02,Negombo,Personal Care,Shampoo 180ml,650,1,0,Card,Walk-in
+LM-00159,2026-02-02,Kandy,Groceries,Dhal 1kg,420,2,0,Cash,Walk-in
+LM-00160,2026-02-02,Negombo,Fresh Produce,Carrots 500g,230,2,0,Cash,Member
+LM-00161,2026-02-02,Galle,Beverages,Bottled Water 1.5L,150,1,0,Card,Member
+LM-00162,2026-02-02,Colombo,Personal Care,Soap Bar,130,2,0,Cash,Walk-in
+LM-00163,2026-02-02,Galle,Fresh Produce,Carrots 500g,230,1,0,Card,Walk-in
+LM-00164,2026-02-03,Kandy,Groceries,Coconut Oil 750ml,980,1,0.1,Card,Member
+LM-00165,2026-02-03,Galle,Fresh Produce,Tomatoes 500g,280,2,0,Card,Member
+LM-00166,2026-02-03,Negombo,Groceries,Sugar 1kg,330,2,0,Cash,Walk-in
+LM-00167,2026-02-04,Negombo,Groceries,Coconut Oil 750ml,980,1,0,QR Pay,Member
+LM-00168,2026-02-04,Kandy,Personal Care,Shampoo 180ml,650,1,0,Card,Walk-in
+LM-00169,2026-02-04,Negombo,Groceries,Samba Rice 5kg,1450,3,0.05,QR Pay,Member
+LM-00170,2026-02-05,Kandy,Groceries,Dhal 1kg,420,6,0,Cash,Walk-in
+LM-00171,2026-02-05,Jaffna,Personal Care,Soap Bar,130,2,0.1,Cash,Member
+LM-00172,2026-02-05,Colombo,Personal Care,Toothpaste 120g,380,2,0.05,Cash,Member
+LM-00173,2026-02-05,Kandy,Beverages,Ceylon Tea 400g,780,2,0,QR Pay,Walk-in
+LM-00174,2026-02-06,Kandy,Groceries,Dhal 1kg,420,3,0,Cash,Walk-in
+LM-00175,2026-02-06,Colombo,Personal Care,Soap Bar,130,2,0.1,Card,Walk-in
+LM-00176,2026-02-07,Galle,Fresh Produce,Eggs (10 pack),620,1,0,QR Pay,Walk-in
+LM-00177,2026-02-07,Kandy,Fresh Produce,Bananas 1kg,350,1,0.05,Cash,Member
+LM-00178,2026-02-07,Colombo,Fresh Produce,Carrots 500g,230,2,0,Cash,Member
+LM-00179,2026-02-07,Galle,Groceries,Sugar 1kg,330,4,0.1,Card,Member
+LM-00180,2026-02-07,Jaffna,Groceries,Sugar 1kg,330,2,0,Cash,Walk-in
+LM-00181,2026-02-07,Galle,Personal Care,Toothpaste 120g,380,3,0,QR Pay,Member
+LM-00182,2026-02-07,Kandy,Beverages,Milk Powder 400g,1150,3,0,Cash,Member
+LM-00183,2026-02-07,Kandy,Personal Care,Toothpaste 120g,380,1,0,Cash,Walk-in
+LM-00184,2026-02-07,Negombo,Groceries,Sugar 1kg,330,2,0.1,Card,Member
+LM-00185,2026-02-07,Kandy,Beverages,Milk Powder 400g,1150,8,0.05,Cash,Member
+LM-00186,2026-02-08,Kandy,Groceries,Coconut Oil 750ml,980,1,0.05,Cash,Member
+LM-00187,2026-02-08,Negombo,Groceries,Dhal 1kg,420,2,0,QR Pay,Walk-in
+LM-00188,2026-02-08,Kandy,Personal Care,Shampoo 180ml,650,1,0,QR Pay,Member
+LM-00189,2026-02-08,Negombo,Groceries,Samba Rice 5kg,1450,3,0,Online,Member
+LM-00190,2026-02-08,Colombo,Household,Dish Wash Liquid 500ml,420,4,0,Cash,Member
+LM-00191,2026-02-08,Jaffna,Fresh Produce,Bananas 1kg,350,2,0,QR Pay,Member
+LM-00192,2026-02-08,Galle,Personal Care,Toothpaste 120g,380,3,0.05,Cash,Member
+LM-00193,2026-02-09,Galle,Groceries,Sugar 1kg,330,1,0,Cash,Member
+LM-00194,2026-02-09,Jaffna,Personal Care,Toothpaste 120g,380,7,0.05,Cash,Walk-in
+LM-00195,2026-02-09,Colombo,Groceries,Samba Rice 5kg,1450,1,0,QR Pay,Walk-in
+LM-00196,2026-02-09,Jaffna,Fresh Produce,Carrots 500g,230,2,0,Online,Walk-in
+LM-00197,2026-02-09,Kandy,Groceries,Wheat Flour 1kg,290,1,0,QR Pay,Walk-in
+LM-00198,2026-02-09,Galle,Beverages,Soft Drink 1.5L,360,4,0.1,Cash,Walk-in
+LM-00199,2026-02-09,Jaffna,Personal Care,Toothpaste 120g,380,1,0.05,Cash,Walk-in
+LM-00200,2026-02-09,Kandy,Beverages,Bottled Water 1.5L,150,1,0,Card,Walk-in
+LM-00201,2026-02-10,Galle,Personal Care,Toothpaste 120g,380,1,0,Cash,Walk-in
+LM-00202,2026-02-10,Negombo,Household,Laundry Detergent 1kg,690,2,0.05,Online,Member
+LM-00203,2026-02-10,Colombo,Fresh Produce,Carrots 500g,230,2,0.1,QR Pay,Member
+LM-00204,2026-02-10,Negombo,Household,Dish Wash Liquid 500ml,420,1,0,Cash,Walk-in
+LM-00205,2026-02-10,Galle,Fresh Produce,Eggs (10 pack),620,3,0,Cash,Walk-in
+LM-00206,2026-02-10,Negombo,Groceries,Sugar 1kg,330,3,0.05,Cash,Member
+LM-00207,2026-02-10,Galle,Personal Care,Soap Bar,130,3,0,Online,Walk-in
+LM-00208,2026-02-10,Colombo,Fresh Produce,Bananas 1kg,350,2,0.05,Card,Member
+LM-00209,2026-02-10,Galle,Household,Laundry Detergent 1kg,690,2,0,QR Pay,Walk-in
+LM-00210,2026-02-11,Galle,Fresh Produce,Carrots 500g,230,2,0.1,Cash,Member
+LM-00211,2026-02-11,Kandy,Beverages,Soft Drink 1.5L,360,4,0.05,Cash,Member
+LM-00212,2026-02-11,Negombo,Fresh Produce,Tomatoes 500g,280,2,0,Cash,Member
+LM-00213,2026-02-11,Negombo,Beverages,Bottled Water 1.5L,150,1,0,Card,Walk-in
+LM-00214,2026-02-11,Colombo,Groceries,Coconut Oil 750ml,980,7,0,Cash,Member
+LM-00215,2026-02-11,Negombo,Groceries,Sugar 1kg,330,1,0.05,Card,Walk-in
+LM-00216,2026-02-12,Jaffna,Beverages,Milk Powder 400g,1150,1,0,Card,Walk-in
+LM-00217,2026-02-12,Kandy,Fresh Produce,Tomatoes 500g,280,2,0.1,Card,Walk-in
+LM-00218,2026-02-12,Jaffna,Groceries,Dhal 1kg,420,10,0,Card,Walk-in
+LM-00219,2026-02-12,Negombo,Groceries,Samba Rice 5kg,1450,3,0,QR Pay,Walk-in
+LM-00220,2026-02-12,Negombo,Fresh Produce,Bananas 1kg,350,2,0,Cash,Walk-in
+LM-00221,2026-02-12,Colombo,Personal Care,Shampoo 180ml,650,1,0,Card,Walk-in
+LM-00222,2026-02-12,Galle,Groceries,Wheat Flour 1kg,290,2,0.05,QR Pay,Member
+LM-00223,2026-02-12,Kandy,Fresh Produce,Eggs (10 pack),620,2,0.05,QR Pay,Walk-in
+LM-00224,2026-02-13,Kandy,Beverages,Milk Powder 400g,1150,3,0,Cash,Walk-in
+LM-00225,2026-02-13,Colombo,Beverages,Bottled Water 1.5L,150,6,0,Cash,Walk-in
+LM-00226,2026-02-14,Colombo,Fresh Produce,Bananas 1kg,350,4,0,Cash,Walk-in
+LM-00227,2026-02-14,Colombo,Fresh Produce,Carrots 500g,230,1,0,Card,Walk-in
+LM-00228,2026-02-14,Kandy,Fresh Produce,Eggs (10 pack),620,2,0,QR Pay,Walk-in
+LM-00229,2026-02-14,Negombo,Groceries,Dhal 1kg,420,2,0.05,Cash,Walk-in
+LM-00230,2026-02-14,Jaffna,Beverages,Milk Powder 400g,1150,1,0,Cash,Member
+LM-00231,2026-02-14,Colombo,Groceries,Samba Rice 5kg,1450,4,0.1,QR Pay,Member
+LM-00232,2026-02-15,Colombo,Groceries,Wheat Flour 1kg,290,2,0.05,Card,Walk-in
+LM-00233,2026-02-15,Kandy,Groceries,Wheat Flour 1kg,290,1,0.1,Cash,Member
+LM-00234,2026-02-15,Colombo,Groceries,Samba Rice 5kg,1450,2,0.05,QR Pay,Member
+LM-00235,2026-02-15,Negombo,Fresh Produce,Carrots 500g,230,1,0,Cash,Walk-in
+LM-00236,2026-02-15,Colombo,Fresh Produce,Carrots 500g,230,3,0,Online,Walk-in
+LM-00237,2026-02-16,Colombo,Fresh Produce,Tomatoes 500g,280,4,0.1,QR Pay,Member
+LM-00238,2026-02-16,Negombo,Household,Dish Wash Liquid 500ml,420,1,0,Cash,Member
+LM-00239,2026-02-17,Colombo,Fresh Produce,Carrots 500g,230,2,0.1,Card,Member
+LM-00240,2026-02-17,Jaffna,Groceries,Dhal 1kg,420,2,0,QR Pay,Walk-in
+LM-00241,2026-02-17,Kandy,Household,Tissue Pack,520,1,0,QR Pay,Member
+LM-00242,2026-02-18,Galle,Groceries,Wheat Flour 1kg,290,2,0.05,Cash,Member
+LM-00243,2026-02-18,Jaffna,Personal Care,Soap Bar,130,1,0,Card,Walk-in
+LM-00244,2026-02-18,Colombo,Fresh Produce,Eggs (10 pack),620,4,0,Cash,Walk-in
+LM-00245,2026-02-19,Jaffna,Fresh Produce,Eggs (10 pack),620,7,0.05,QR Pay,Member
+LM-00246,2026-02-19,Colombo,Groceries,Sugar 1kg,330,1,0.1,Cash,Walk-in
+LM-00247,2026-02-19,Galle,Fresh Produce,Eggs (10 pack),620,1,0,Cash,Walk-in
+LM-00248,2026-02-20,Jaffna,Fresh Produce,Eggs (10 pack),620,1,0.1,Card,Member
+LM-00249,2026-02-20,Colombo,Groceries,Sugar 1kg,330,1,0.05,Cash,Walk-in
+LM-00250,2026-02-20,Kandy,Personal Care,Shampoo 180ml,650,3,0,Cash,Walk-in
+LM-00251,2026-02-20,Colombo,Groceries,Sugar 1kg,330,2,0,QR Pay,Walk-in
+LM-00252,2026-02-20,Colombo,Personal Care,Toothpaste 120g,380,2,0,Cash,Walk-in
+LM-00253,2026-02-20,Colombo,Fresh Produce,Carrots 500g,230,2,0,Cash,Walk-in
+LM-00254,2026-02-20,Colombo,Fresh Produce,Tomatoes 500g,280,7,0.05,Cash,Member
+LM-00255,2026-02-20,Negombo,Beverages,Ceylon Tea 400g,780,2,0,Card,Walk-in
+LM-00256,2026-02-21,Galle,Groceries,Coconut Oil 750ml,980,1,0,Card,Member
+LM-00257,2026-02-21,Negombo,Personal Care,Toothpaste 120g,380,1,0.05,Cash,Member
+LM-00258,2026-02-21,Colombo,Beverages,Ceylon Tea 400g,780,3,0,Cash,Walk-in
+LM-00259,2026-02-21,Colombo,Groceries,Sugar 1kg,330,1,0.05,Cash,Walk-in
+LM-00260,2026-02-21,Negombo,Household,Laundry Detergent 1kg,690,3,0,QR Pay,Walk-in
+LM-00261,2026-02-21,Kandy,Beverages,Milk Powder 400g,1150,1,0,Card,Walk-in
+LM-00262,2026-02-21,Galle,Fresh Produce,Tomatoes 500g,280,3,0.05,Cash,Member
+LM-00263,2026-02-21,Colombo,Fresh Produce,Bananas 1kg,350,6,0,QR Pay,Member
+LM-00264,2026-02-21,Colombo,Personal Care,Shampoo 180ml,650,2,0,Card,Walk-in
+LM-00265,2026-02-21,Colombo,Beverages,Bottled Water 1.5L,150,2,0,QR Pay,Walk-in
+LM-00266,2026-02-21,Negombo,Personal Care,Soap Bar,130,1,0.05,Cash,Member
+LM-00267,2026-02-22,Kandy,Groceries,Samba Rice 5kg,1450,1,0,Card,Walk-in
+LM-00268,2026-02-22,Jaffna,Beverages,Bottled Water 1.5L,150,2,0,Cash,Member
+LM-00269,2026-02-22,Colombo,Personal Care,Soap Bar,130,1,0,QR Pay,Walk-in
+LM-00270,2026-02-23,Galle,Beverages,Bottled Water 1.5L,150,2,0,Cash,Walk-in
+LM-00271,2026-02-23,Jaffna,Groceries,Coconut Oil 750ml,980,5,0.05,Online,Member
+LM-00272,2026-02-23,Galle,Beverages,Ceylon Tea 400g,780,3,0,QR Pay,Member
+LM-00273,2026-02-24,Colombo,Groceries,Wheat Flour 1kg,290,1,0.05,Cash,Member
+LM-00274,2026-02-24,Colombo,Personal Care,Soap Bar,130,1,0,Cash,Walk-in
+LM-00275,2026-02-24,Negombo,Beverages,Milk Powder 400g,1150,2,0,Card,Walk-in
+LM-00276,2026-02-25,Galle,Groceries,Sugar 1kg,330,2,0,Cash,Walk-in
+LM-00277,2026-02-25,Colombo,Groceries,Wheat Flour 1kg,290,2,0.05,Cash,Member
+LM-00278,2026-02-26,Negombo,Personal Care,Soap Bar,130,1,0,Card,Walk-in
+LM-00279,2026-02-26,Negombo,Personal Care,Soap Bar,130,2,0,Cash,Walk-in
+LM-00280,2026-02-26,Jaffna,Groceries,Sugar 1kg,330,2,0,Online,Walk-in
+LM-00281,2026-02-26,Colombo,Groceries,Sugar 1kg,330,1,0,Cash,Walk-in
+LM-00282,2026-02-27,Kandy,Fresh Produce,Tomatoes 500g,280,1,0,Cash,Member
+LM-00283,2026-02-27,Negombo,Groceries,Sugar 1kg,330,3,0,Cash,Member
+LM-00284,2026-02-27,Negombo,Fresh Produce,Carrots 500g,230,1,0,QR Pay,Member
+LM-00285,2026-02-27,Negombo,Groceries,Sugar 1kg,330,1,0.05,Cash,Member
+LM-00286,2026-02-27,Galle,Fresh Produce,Carrots 500g,230,1,0,Cash,Walk-in
+LM-00287,2026-02-28,Colombo,Beverages,Milk Powder 400g,1150,1,0,Cash,Walk-in
+LM-00288,2026-02-28,Kandy,Fresh Produce,Eggs (10 pack),620,2,0.05,Online,Walk-in
+LM-00289,2026-02-28,Kandy,Household,Laundry Detergent 1kg,690,1,0.1,QR Pay,Member
+LM-00290,2026-02-28,Galle,Household,Tissue Pack,520,3,0,Cash,Walk-in
+LM-00291,2026-03-01,Galle,Personal Care,Soap Bar,130,3,0,Card,Walk-in
+LM-00292,2026-03-01,Jaffna,Fresh Produce,Bananas 1kg,350,1,0,Online,Walk-in
+LM-00293,2026-03-01,Kandy,Groceries,Dhal 1kg,420,1,0.1,QR Pay,Walk-in
+LM-00294,2026-03-01,Galle,Fresh Produce,Bananas 1kg,350,2,0,Cash,Walk-in
+LM-00295,2026-03-01,Jaffna,Groceries,Sugar 1kg,330,1,0.05,Card,Walk-in
+LM-00296,2026-03-01,Colombo,Fresh Produce,Bananas 1kg,350,2,0,Cash,Walk-in
+LM-00297,2026-03-01,Galle,Fresh Produce,Eggs (10 pack),620,4,0,Cash,Member
+LM-00298,2026-03-01,Kandy,Beverages,Ceylon Tea 400g,780,3,0.05,QR Pay,Member
+LM-00299,2026-03-02,Colombo,Groceries,Wheat Flour 1kg,290,1,0.1,Cash,Member
+LM-00300,2026-03-02,Galle,Personal Care,Shampoo 180ml,650,1,0,Cash,Member
+LM-00301,2026-03-02,Negombo,Beverages,Soft Drink 1.5L,360,1,0.05,Card,Member
+LM-00302,2026-03-03,Colombo,Groceries,Sugar 1kg,330,3,0.05,Cash,Walk-in
+LM-00303,2026-03-03,Colombo,Beverages,Soft Drink 1.5L,360,1,0.1,Cash,Walk-in
+LM-00304,2026-03-03,Kandy,Fresh Produce,Eggs (10 pack),620,2,0.05,QR Pay,Member
+LM-00305,2026-03-03,Kandy,Groceries,Wheat Flour 1kg,290,2,0.05,Cash,Walk-in
+LM-00306,2026-03-04,Colombo,Fresh Produce,Bananas 1kg,350,1,0,Cash,Walk-in
+LM-00307,2026-03-05,Galle,Groceries,Sugar 1kg,330,1,0.1,QR Pay,Member
+LM-00308,2026-03-05,Jaffna,Groceries,Wheat Flour 1kg,290,4,0,Online,Walk-in
+LM-00309,2026-03-06,Galle,Beverages,Ceylon Tea 400g,780,3,0,Cash,Walk-in
+LM-00310,2026-03-06,Negombo,Fresh Produce,Bananas 1kg,350,1,0.05,QR Pay,Walk-in
+LM-00311,2026-03-07,Colombo,Personal Care,Soap Bar,130,1,0,Card,Walk-in
+LM-00312,2026-03-07,Jaffna,Fresh Produce,Carrots 500g,230,1,0.05,Online,Member
+LM-00313,2026-03-07,Colombo,Beverages,Bottled Water 1.5L,150,5,0,Cash,Walk-in
+LM-00314,2026-03-07,Jaffna,Beverages,Ceylon Tea 400g,780,1,0,Card,Walk-in
+LM-00315,2026-03-08,Kandy,Groceries,Wheat Flour 1kg,290,4,0.1,Cash,Member
+LM-00316,2026-03-08,Kandy,Groceries,Wheat Flour 1kg,290,2,0.1,Cash,Member
+LM-00317,2026-03-08,Galle,Fresh Produce,Carrots 500g,230,1,0.05,Online,Member
+LM-00318,2026-03-09,Colombo,Groceries,Wheat Flour 1kg,290,1,0,Cash,Walk-in
+LM-00319,2026-03-09,Colombo,Groceries,Sugar 1kg,330,4,0.05,Cash,Walk-in
+LM-00320,2026-03-09,Negombo,Fresh Produce,Bananas 1kg,350,1,0,Cash,Walk-in
+LM-00321,2026-03-09,Galle,Personal Care,Shampoo 180ml,650,1,0,Card,Walk-in
+LM-00322,2026-03-09,Galle,Fresh Produce,Eggs (10 pack),620,1,0,Cash,Member
+LM-00323,2026-03-10,Colombo,Groceries,Samba Rice 5kg,1450,3,0,QR Pay,Walk-in
+LM-00324,2026-03-11,Colombo,Personal Care,Toothpaste 120g,380,2,0.05,QR Pay,Member
+LM-00325,2026-03-11,Galle,Beverages,Ceylon Tea 400g,780,2,0,Card,Walk-in
+LM-00326,2026-03-11,Negombo,Personal Care,Toothpaste 120g,380,1,0.1,Cash,Member
+LM-00327,2026-03-12,Negombo,Personal Care,Toothpaste 120g,380,2,0,Cash,Member
+LM-00328,2026-03-12,Colombo,Fresh Produce,Carrots 500g,230,2,0.05,Card,Walk-in
+LM-00329,2026-03-12,Galle,Beverages,Milk Powder 400g,1150,1,0,Cash,Walk-in
+LM-00330,2026-03-13,Kandy,Beverages,Soft Drink 1.5L,360,3,0,Card,Walk-in
+LM-00331,2026-03-13,Colombo,Fresh Produce,Tomatoes 500g,280,2,0,Cash,Member
+LM-00332,2026-03-13,Galle,Beverages,Bottled Water 1.5L,150,4,0,Card,Member
+LM-00333,2026-03-13,Jaffna,Groceries,Wheat Flour 1kg,290,6,0,Card,Walk-in
+LM-00334,2026-03-14,Kandy,Fresh Produce,Bananas 1kg,350,1,0.05,Cash,Member
+LM-00335,2026-03-14,Galle,Beverages,Bottled Water 1.5L,150,1,0,Cash,Member
+LM-00336,2026-03-14,Jaffna,Household,Laundry Detergent 1kg,690,1,0,Online,Walk-in
+LM-00337,2026-03-14,Negombo,Groceries,Coconut Oil 750ml,980,1,0,QR Pay,Member
+LM-00338,2026-03-14,Colombo,Beverages,Soft Drink 1.5L,360,1,0,Cash,Member
+LM-00339,2026-03-14,Colombo,Personal Care,Soap Bar,130,3,0,Card,Walk-in
+LM-00340,2026-03-14,Jaffna,Fresh Produce,Bananas 1kg,350,1,0,QR Pay,Walk-in
+LM-00341,2026-03-15,Galle,Household,Tissue Pack,520,2,0,Card,Member
+LM-00342,2026-03-15,Negombo,Beverages,Soft Drink 1.5L,360,1,0.05,Cash,Member
+LM-00343,2026-03-15,Colombo,Fresh Produce,Carrots 500g,230,1,0,Cash,Walk-in
+LM-00344,2026-03-15,Negombo,Beverages,Bottled Water 1.5L,150,1,0.1,Card,Member
+LM-00345,2026-03-15,Colombo,Beverages,Milk Powder 400g,1150,1,0,QR Pay,Member
+LM-00346,2026-03-16,Negombo,Fresh Produce,Tomatoes 500g,280,1,0,Cash,Walk-in
+LM-00347,2026-03-16,Colombo,Groceries,Coconut Oil 750ml,980,1,0.05,Online,Walk-in
+LM-00348,2026-03-16,Kandy,Household,Dish Wash Liquid 500ml,420,1,0,Cash,Member
+LM-00349,2026-03-16,Jaffna,Groceries,Sugar 1kg,330,1,0,QR Pay,Walk-in
+LM-00350,2026-03-17,Jaffna,Beverages,Bottled Water 1.5L,150,2,0,Online,Member
+LM-00351,2026-03-17,Colombo,Groceries,Sugar 1kg,330,3,0.1,QR Pay,Member
+LM-00352,2026-03-18,Negombo,Beverages,Bottled Water 1.5L,150,3,0,Cash,Member
+LM-00353,2026-03-18,Negombo,Household,Laundry Detergent 1kg,690,2,0,Cash,Walk-in
+LM-00354,2026-03-19,Kandy,Beverages,Soft Drink 1.5L,360,1,0.1,QR Pay,Member
+LM-00355,2026-03-19,Negombo,Fresh Produce,Bananas 1kg,350,3,0,Cash,Member
+LM-00356,2026-03-19,Colombo,Household,Dish Wash Liquid 500ml,420,1,0,Card,Walk-in
+LM-00357,2026-03-19,Galle,Groceries,Samba Rice 5kg,1450,2,0,QR Pay,Member
+LM-00358,2026-03-19,Negombo,Groceries,Dhal 1kg,420,2,0,Card,Walk-in
+LM-00359,2026-03-19,Negombo,Personal Care,Shampoo 180ml,650,1,0,Card,Walk-in
+LM-00360,2026-03-20,Colombo,Personal Care,Shampoo 180ml,650,1,0,Online,Member
+LM-00361,2026-03-20,Colombo,Fresh Produce,Eggs (10 pack),620,1,0.1,QR Pay,Member
+LM-00362,2026-03-20,Galle,Beverages,Soft Drink 1.5L,360,3,0,Cash,Walk-in
+LM-00363,2026-03-20,Galle,Beverages,Soft Drink 1.5L,360,1,0.05,Card,Member
+LM-00364,2026-03-20,Kandy,Beverages,Soft Drink 1.5L,360,2,0,Card,Walk-in
+LM-00365,2026-03-21,Kandy,Groceries,Sugar 1kg,330,3,0.1,Cash,Member
+LM-00366,2026-03-21,Kandy,Personal Care,Shampoo 180ml,650,1,0,Cash,Member
+LM-00367,2026-03-21,Kandy,Beverages,Bottled Water 1.5L,150,2,0.1,QR Pay,Walk-in
+LM-00368,2026-03-21,Jaffna,Fresh Produce,Eggs (10 pack),620,2,0,QR Pay,Member
+LM-00369,2026-03-21,Colombo,Groceries,Dhal 1kg,420,1,0,Cash,Member
+LM-00370,2026-03-21,Colombo,Household,Laundry Detergent 1kg,690,3,0,QR Pay,Member
+LM-00371,2026-03-21,Jaffna,Fresh Produce,Tomatoes 500g,280,2,0.1,Card,Member
+LM-00372,2026-03-22,Galle,Groceries,Dhal 1kg,420,3,0,Card,Member
+LM-00373,2026-03-22,Kandy,Household,Tissue Pack,520,1,0.1,Cash,Member
+LM-00374,2026-03-22,Kandy,Groceries,Coconut Oil 750ml,980,1,0,Card,Walk-in
+LM-00375,2026-03-22,Negombo,Beverages,Soft Drink 1.5L,360,2,0,Card,Member
+LM-00376,2026-03-22,Jaffna,Household,Tissue Pack,520,4,0,Cash,Walk-in
+LM-00377,2026-03-23,Colombo,Fresh Produce,Carrots 500g,230,1,0,Online,Walk-in
+LM-00378,2026-03-23,Colombo,Groceries,Dhal 1kg,420,2,0,Online,Walk-in
+LM-00379,2026-03-23,Negombo,Groceries,Coconut Oil 750ml,980,6,0.05,QR Pay,Member
+LM-00380,2026-03-23,Kandy,Beverages,Milk Powder 400g,1150,1,0,Cash,Member
+LM-00381,2026-03-23,Galle,Personal Care,Soap Bar,130,1,0,QR Pay,Walk-in
+LM-00382,2026-03-23,Negombo,Household,Tissue Pack,520,1,0.05,Card,Walk-in
+LM-00383,2026-03-23,Kandy,Groceries,Dhal 1kg,420,6,0.05,QR Pay,Member
+LM-00384,2026-03-24,Negombo,Personal Care,Shampoo 180ml,650,1,0,Card,Walk-in
+LM-00385,2026-03-24,Kandy,Beverages,Bottled Water 1.5L,150,1,0,QR Pay,Member
+LM-00386,2026-03-24,Kandy,Groceries,Samba Rice 5kg,1450,3,0,Cash,Member
+LM-00387,2026-03-25,Colombo,Personal Care,Shampoo 180ml,650,1,0.05,Card,Member
+LM-00388,2026-03-25,Negombo,Beverages,Bottled Water 1.5L,150,3,0,QR Pay,Walk-in
+LM-00389,2026-03-25,Colombo,Fresh Produce,Eggs (10 pack),620,1,0,Card,Member
+LM-00390,2026-03-25,Jaffna,Fresh Produce,Carrots 500g,230,5,0,Cash,Walk-in
+LM-00391,2026-03-25,Kandy,Household,Tissue Pack,520,3,0,Card,Member
+LM-00392,2026-03-26,Colombo,Fresh Produce,Carrots 500g,230,4,0.05,QR Pay,Member
+LM-00393,2026-03-26,Colombo,Household,Tissue Pack,520,1,0,Card,Walk-in
+LM-00394,2026-03-26,Kandy,Beverages,Bottled Water 1.5L,150,4,0,Cash,Member
+LM-00395,2026-03-26,Negombo,Household,Dish Wash Liquid 500ml,420,1,0,Online,Member
+LM-00396,2026-03-26,Colombo,Beverages,Bottled Water 1.5L,150,1,0,Card,Walk-in
+LM-00397,2026-03-26,Galle,Beverages,Soft Drink 1.5L,360,2,0,Cash,Member
+LM-00398,2026-03-27,Jaffna,Beverages,Bottled Water 1.5L,150,1,0.05,Card,Member
+LM-00399,2026-03-27,Galle,Beverages,Soft Drink 1.5L,360,1,0.05,Cash,Member
+LM-00400,2026-03-27,Negombo,Beverages,Soft Drink 1.5L,360,1,0.05,Card,Walk-in
+LM-00401,2026-03-27,Colombo,Beverages,Bottled Water 1.5L,150,1,0.05,Cash,Member
+LM-00402,2026-03-27,Kandy,Beverages,Soft Drink 1.5L,360,2,0,Cash,Walk-in
+LM-00403,2026-03-27,Colombo,Groceries,Wheat Flour 1kg,290,2,0,QR Pay,Walk-in
+LM-00404,2026-03-27,Colombo,Personal Care,Toothpaste 120g,380,2,0,QR Pay,Member
+LM-00405,2026-03-27,Colombo,Fresh Produce,Tomatoes 500g,280,1,0.1,Card,Walk-in
+LM-00406,2026-03-28,Kandy,Groceries,Sugar 1kg,330,1,0.05,Cash,Member
+LM-00407,2026-03-28,Colombo,Fresh Produce,Carrots 500g,230,1,0,QR Pay,Walk-in
+LM-00408,2026-03-28,Colombo,Beverages,Ceylon Tea 400g,780,2,0,Cash,Walk-in
+LM-00409,2026-03-29,Negombo,Fresh Produce,Tomatoes 500g,280,3,0,Cash,Member
+LM-00410,2026-03-29,Galle,Beverages,Soft Drink 1.5L,360,3,0.1,Card,Member
+LM-00411,2026-03-30,Negombo,Fresh Produce,Tomatoes 500g,280,1,0.05,Cash,Walk-in
+LM-00412,2026-03-30,Colombo,Beverages,Ceylon Tea 400g,780,2,0,QR Pay,Member
+LM-00413,2026-03-30,Colombo,Fresh Produce,Tomatoes 500g,280,1,0.05,Cash,Member
+LM-00414,2026-03-30,Galle,Personal Care,Toothpaste 120g,380,1,0,Cash,Walk-in
+LM-00415,2026-03-31,Kandy,Groceries,Dhal 1kg,420,1,0,Cash,Member
+LM-00416,2026-03-31,Colombo,Personal Care,Toothpaste 120g,380,1,0,QR Pay,Walk-in
+LM-00417,2026-03-31,Kandy,Fresh Produce,Tomatoes 500g,280,1,0.05,Cash,Walk-in
+LM-00418,2026-03-31,Kandy,Groceries,Dhal 1kg,420,1,0,Card,Walk-in
+LM-00419,2026-03-31,Colombo,Fresh Produce,Eggs (10 pack),620,6,0,Cash,Walk-in
+LM-00420,2026-04-01,Jaffna,Groceries,Samba Rice 5kg,1450,1,0,Cash,Member
+LM-00421,2026-04-01,Galle,Groceries,Dhal 1kg,420,1,0,Cash,Member
+LM-00422,2026-04-01,Jaffna,Fresh Produce,Carrots 500g,230,1,0.05,Card,Walk-in
+LM-00423,2026-04-01,Galle,Fresh Produce,Carrots 500g,230,2,0,QR Pay,Walk-in
+LM-00424,2026-04-01,Jaffna,Fresh Produce,Eggs (10 pack),620,5,0,Card,Walk-in
+LM-00425,2026-04-01,Colombo,Household,Dish Wash Liquid 500ml,420,1,0.05,Card,Member
+LM-00426,2026-04-01,Negombo,Beverages,Bottled Water 1.5L,150,1,0,Online,Member
+LM-00427,2026-04-02,Negombo,Groceries,Coconut Oil 750ml,980,5,0,Cash,Walk-in
+LM-00428,2026-04-02,Jaffna,Fresh Produce,Eggs (10 pack),620,2,0,Cash,Walk-in
+LM-00429,2026-04-02,Galle,Household,Laundry Detergent 1kg,690,1,0,Cash,Walk-in
+LM-00430,2026-04-02,Jaffna,Personal Care,Toothpaste 120g,380,1,0,Cash,Walk-in
+LM-00431,2026-04-03,Colombo,Beverages,Bottled Water 1.5L,150,3,0,Cash,Walk-in
+LM-00432,2026-04-03,Kandy,Fresh Produce,Carrots 500g,230,5,0.05,QR Pay,Member
+LM-00433,2026-04-03,Colombo,Groceries,Dhal 1kg,420,4,0.05,Cash,Member
+LM-00434,2026-04-03,Kandy,Beverages,Soft Drink 1.5L,360,1,0,Card,Walk-in
+LM-00435,2026-04-03,Galle,Groceries,Dhal 1kg,420,4,0,Cash,Member
+LM-00436,2026-04-03,Galle,Fresh Produce,Tomatoes 500g,280,1,0,Cash,Walk-in
+LM-00437,2026-04-03,Galle,Fresh Produce,Carrots 500g,230,2,0.05,Card,Member
+LM-00438,2026-04-03,Negombo,Groceries,Dhal 1kg,420,1,0,Cash,Walk-in
+LM-00439,2026-04-04,Negombo,Groceries,Dhal 1kg,420,2,0.1,Online,Walk-in
+LM-00440,2026-04-04,Kandy,Beverages,Bottled Water 1.5L,150,3,0,Cash,Walk-in
+LM-00441,2026-04-04,Galle,Beverages,Ceylon Tea 400g,780,2,0,Cash,Walk-in
+LM-00442,2026-04-05,Colombo,Personal Care,Toothpaste 120g,380,1,0,Cash,Walk-in
+LM-00443,2026-04-05,Jaffna,Beverages,Ceylon Tea 400g,780,1,0,Cash,Member
+LM-00444,2026-04-05,Kandy,Groceries,Coconut Oil 750ml,980,4,0,Cash,Walk-in
+LM-00445,2026-04-05,Colombo,Personal Care,Soap Bar,130,1,0.05,Card,Walk-in
+LM-00446,2026-04-05,Jaffna,Groceries,Coconut Oil 750ml,980,1,0,Cash,Walk-in
+LM-00447,2026-04-05,Colombo,Groceries,Sugar 1kg,330,3,0,Card,Walk-in
+LM-00448,2026-04-05,Kandy,Groceries,Dhal 1kg,420,3,0,QR Pay,Walk-in
+LM-00449,2026-04-06,Kandy,Groceries,Dhal 1kg,420,2,0.05,Online,Member
+LM-00450,2026-04-06,Colombo,Personal Care,Soap Bar,130,2,0,Card,Walk-in
+LM-00451,2026-04-06,Galle,Beverages,Bottled Water 1.5L,150,1,0,Cash,Walk-in
+LM-00452,2026-04-06,Colombo,Groceries,Sugar 1kg,330,1,0.1,Cash,Member
+LM-00453,2026-04-06,Negombo,Personal Care,Toothpaste 120g,380,2,0.05,Cash,Walk-in
+LM-00454,2026-04-06,Colombo,Groceries,Wheat Flour 1kg,290,2,0,Online,Walk-in
+LM-00455,2026-04-06,Negombo,Groceries,Dhal 1kg,420,1,0,Card,Member
+LM-00456,2026-04-06,Kandy,Groceries,Samba Rice 5kg,1450,1,0,Cash,Walk-in
+LM-00457,2026-04-07,Kandy,Fresh Produce,Tomatoes 500g,280,1,0,Cash,Member
+LM-00458,2026-04-07,Galle,Groceries,Dhal 1kg,420,1,0.05,Cash,Walk-in
+LM-00459,2026-04-07,Kandy,Beverages,Milk Powder 400g,1150,1,0.05,QR Pay,Member
+LM-00460,2026-04-07,Kandy,Personal Care,Soap Bar,130,1,0,Cash,Walk-in
+LM-00461,2026-04-07,Kandy,Household,Dish Wash Liquid 500ml,420,1,0.1,Cash,Member
+LM-00462,2026-04-07,Kandy,Personal Care,Shampoo 180ml,650,3,0,Card,Member
+LM-00463,2026-04-07,Galle,Personal Care,Soap Bar,130,1,0,QR Pay,Walk-in
+LM-00464,2026-04-08,Kandy,Household,Tissue Pack,520,1,0.05,Cash,Walk-in
+LM-00465,2026-04-08,Galle,Fresh Produce,Tomatoes 500g,280,2,0.1,QR Pay,Member
+LM-00466,2026-04-08,Galle,Personal Care,Shampoo 180ml,650,1,0,Cash,Walk-in
+LM-00467,2026-04-08,Colombo,Fresh Produce,Eggs (10 pack),620,1,0,QR Pay,Walk-in
+LM-00468,2026-04-09,Colombo,Groceries,Sugar 1kg,330,1,0,Card,Member
+LM-00469,2026-04-09,Colombo,Groceries,Dhal 1kg,420,1,0.1,Card,Walk-in
+LM-00470,2026-04-09,Negombo,Household,Laundry Detergent 1kg,690,2,0,Cash,Member
+LM-00471,2026-04-10,Kandy,Household,Dish Wash Liquid 500ml,420,1,0,Card,Walk-in
+LM-00472,2026-04-10,Kandy,Groceries,Sugar 1kg,330,3,0,Cash,Member
+LM-00473,2026-04-11,Galle,Groceries,Dhal 1kg,420,3,0.05,Card,Member
+LM-00474,2026-04-11,Galle,Groceries,Samba Rice 5kg,1450,1,0,Card,Member
+LM-00475,2026-04-11,Negombo,Household,Laundry Detergent 1kg,690,7,0.05,QR Pay,Member
+LM-00476,2026-04-11,Colombo,Fresh Produce,Eggs (10 pack),620,2,0,Cash,Walk-in
+LM-00477,2026-04-11,Negombo,Fresh Produce,Eggs (10 pack),620,1,0,QR Pay,Member
+LM-00478,2026-04-11,Colombo,Groceries,Coconut Oil 750ml,980,4,0.05,Cash,Walk-in
+LM-00479,2026-04-11,Negombo,Beverages,Ceylon Tea 400g,780,1,0,Card,Member
+LM-00480,2026-04-11,Kandy,Groceries,Samba Rice 5kg,1450,1,0.1,QR Pay,Walk-in
+LM-00481,2026-04-11,Jaffna,Fresh Produce,Eggs (10 pack),620,8,0,Online,Walk-in
+LM-00482,2026-04-12,Colombo,Beverages,Soft Drink 1.5L,360,2,0,Cash,Walk-in
+LM-00483,2026-04-12,Jaffna,Groceries,Sugar 1kg,330,3,0,Card,Member
+LM-00484,2026-04-12,Colombo,Beverages,Milk Powder 400g,1150,1,0.05,Card,Walk-in
+LM-00485,2026-04-12,Jaffna,Groceries,Dhal 1kg,420,1,0,Cash,Walk-in
+LM-00486,2026-04-12,Colombo,Household,Dish Wash Liquid 500ml,420,2,0,Cash,Member
+LM-00487,2026-04-12,Jaffna,Fresh Produce,Eggs (10 pack),620,3,0,Online,Walk-in
+LM-00488,2026-04-12,Negombo,Fresh Produce,Tomatoes 500g,280,6,0.05,Card,Member
+LM-00489,2026-04-13,Colombo,Personal Care,Shampoo 180ml,650,4,0.1,QR Pay,Member
+LM-00490,2026-04-13,Negombo,Fresh Produce,Carrots 500g,230,1,0,QR Pay,Walk-in
+LM-00491,2026-04-13,Colombo,Beverages,Bottled Water 1.5L,150,3,0,QR Pay,Member
+LM-00492,2026-04-13,Kandy,Groceries,Samba Rice 5kg,1450,1,0,Card,Walk-in
+LM-00493,2026-04-13,Colombo,Fresh Produce,Tomatoes 500g,280,1,0,Cash,Walk-in
+LM-00494,2026-04-14,Colombo,Beverages,Milk Powder 400g,1150,3,0,Card,Walk-in
+LM-00495,2026-04-14,Kandy,Fresh Produce,Carrots 500g,230,1,0,Card,Walk-in
+LM-00496,2026-04-14,Negombo,Beverages,Milk Powder 400g,1150,2,0.1,QR Pay,Member
+LM-00497,2026-04-14,Colombo,Groceries,Dhal 1kg,420,1,0,Card,Member
+LM-00498,2026-04-14,Kandy,Groceries,Sugar 1kg,330,10,0,Card,Walk-in
+LM-00499,2026-04-14,Negombo,Groceries,Sugar 1kg,330,1,0.05,Cash,Walk-in
+LM-00500,2026-04-14,Negombo,Groceries,Dhal 1kg,420,3,0.1,QR Pay,Member
+LM-00501,2026-04-14,Colombo,Groceries,Coconut Oil 750ml,980,1,0.05,Online,Walk-in
+LM-00502,2026-04-14,Colombo,Beverages,Bottled Water 1.5L,150,2,0,Cash,Member
+LM-00503,2026-04-15,Jaffna,Groceries,Coconut Oil 750ml,980,1,0,Card,Walk-in
+LM-00504,2026-04-15,Kandy,Beverages,Ceylon Tea 400g,780,2,0,Card,Walk-in
+LM-00505,2026-04-15,Kandy,Personal Care,Soap Bar,130,1,0,Card,Walk-in
+LM-00506,2026-04-16,Kandy,Fresh Produce,Tomatoes 500g,280,2,0,Cash,Walk-in
+LM-00507,2026-04-16,Colombo,Beverages,Milk Powder 400g,1150,2,0,Cash,Member
+LM-00508,2026-04-16,Negombo,Beverages,Bottled Water 1.5L,150,1,0.05,QR Pay,Member
+LM-00509,2026-04-16,Colombo,Groceries,Wheat Flour 1kg,290,2,0.05,Card,Member
+LM-00510,2026-04-16,Negombo,Personal Care,Shampoo 180ml,650,1,0,Cash,Member
+LM-00511,2026-04-16,Colombo,Groceries,Wheat Flour 1kg,290,2,0.1,Cash,Member
+LM-00512,2026-04-16,Negombo,Personal Care,Soap Bar,130,1,0,QR Pay,Walk-in
+LM-00513,2026-04-17,Kandy,Fresh Produce,Eggs (10 pack),620,4,0,QR Pay,Walk-in
+LM-00514,2026-04-17,Colombo,Groceries,Samba Rice 5kg,1450,3,0,Cash,Walk-in
+LM-00515,2026-04-17,Galle,Personal Care,Shampoo 180ml,650,4,0.05,Cash,Member
+LM-00516,2026-04-17,Colombo,Household,Tissue Pack,520,2,0.1,Card,Member
+LM-00517,2026-04-17,Kandy,Groceries,Sugar 1kg,330,1,0.1,Online,Member
+LM-00518,2026-04-17,Negombo,Personal Care,Shampoo 180ml,650,1,0,Card,Member
+LM-00519,2026-04-17,Kandy,Groceries,Dhal 1kg,420,1,0,QR Pay,Walk-in
+LM-00520,2026-04-17,Colombo,Beverages,Bottled Water 1.5L,150,6,0,Cash,Member
+LM-00521,2026-04-17,Kandy,Groceries,Wheat Flour 1kg,290,3,0,Cash,Walk-in
+LM-00522,2026-04-18,Colombo,Beverages,Bottled Water 1.5L,150,2,0,Cash,Member
+LM-00523,2026-04-18,Negombo,Groceries,Sugar 1kg,330,4,0,Cash,Walk-in
+LM-00524,2026-04-18,Negombo,Personal Care,Shampoo 180ml,650,5,0,QR Pay,Member
+LM-00525,2026-04-18,Colombo,Fresh Produce,Bananas 1kg,350,1,0,Cash,Member
+LM-00526,2026-04-18,Colombo,Personal Care,Soap Bar,130,3,0.1,Online,Member
+LM-00527,2026-04-18,Kandy,Fresh Produce,Eggs (10 pack),620,2,0,Cash,Walk-in
+LM-00528,2026-04-18,Jaffna,Beverages,Bottled Water 1.5L,150,2,0,Card,Walk-in
+LM-00529,2026-04-18,Negombo,Groceries,Samba Rice 5kg,1450,1,0,Cash,Walk-in
+LM-00530,2026-04-18,Galle,Beverages,Bottled Water 1.5L,150,3,0.1,Cash,Walk-in
+LM-00531,2026-04-19,Colombo,Groceries,Samba Rice 5kg,1450,4,0,Cash,Walk-in
+LM-00532,2026-04-19,Kandy,Groceries,Wheat Flour 1kg,290,1,0,QR Pay,Walk-in
+LM-00533,2026-04-19,Kandy,Groceries,Sugar 1kg,330,1,0.05,Card,Member
+LM-00534,2026-04-19,Kandy,Groceries,Wheat Flour 1kg,290,1,0,Cash,Member
+LM-00535,2026-04-19,Kandy,Groceries,Dhal 1kg,420,3,0.05,Card,Member
+LM-00536,2026-04-19,Kandy,Beverages,Bottled Water 1.5L,150,1,0.05,Cash,Member
+LM-00537,2026-04-19,Colombo,Beverages,Bottled Water 1.5L,150,2,0.1,Cash,Member
+LM-00538,2026-04-19,Galle,Personal Care,Toothpaste 120g,380,2,0.05,Card,Walk-in
+LM-00539,2026-04-19,Negombo,Household,Laundry Detergent 1kg,690,1,0.05,Card,Walk-in
+LM-00540,2026-04-19,Negombo,Groceries,Samba Rice 5kg,1450,1,0,Cash,Walk-in
+LM-00541,2026-04-19,Kandy,Fresh Produce,Tomatoes 500g,280,1,0,Cash,Member
+LM-00542,2026-04-19,Colombo,Fresh Produce,Bananas 1kg,350,1,0.05,Cash,Walk-in
+LM-00543,2026-04-20,Kandy,Personal Care,Toothpaste 120g,380,4,0.05,Card,Member
+LM-00544,2026-04-20,Negombo,Household,Dish Wash Liquid 500ml,420,1,0,Card,Walk-in
+LM-00545,2026-04-20,Jaffna,Household,Tissue Pack,520,3,0,QR Pay,Member
+LM-00546,2026-04-21,Galle,Beverages,Soft Drink 1.5L,360,3,0,Cash,Member
+LM-00547,2026-04-21,Jaffna,Fresh Produce,Tomatoes 500g,280,3,0.05,Card,Member
+LM-00548,2026-04-21,Kandy,Fresh Produce,Carrots 500g,230,1,0.05,Cash,Member
+LM-00549,2026-04-21,Colombo,Fresh Produce,Eggs (10 pack),620,2,0.05,Card,Walk-in
+LM-00550,2026-04-21,Kandy,Fresh Produce,Tomatoes 500g,280,1,0,QR Pay,Member
+LM-00551,2026-04-21,Negombo,Groceries,Coconut Oil 750ml,980,3,0,Cash,Walk-in
+LM-00552,2026-04-21,Colombo,Fresh Produce,Carrots 500g,230,2,0,QR Pay,Walk-in
+LM-00553,2026-04-21,Colombo,Groceries,Wheat Flour 1kg,290,1,0.05,Cash,Member
+LM-00554,2026-04-21,Colombo,Groceries,Wheat Flour 1kg,290,2,0.05,QR Pay,Member
+LM-00555,2026-04-21,Kandy,Beverages,Ceylon Tea 400g,780,1,0,Card,Member
+LM-00556,2026-04-22,Galle,Personal Care,Shampoo 180ml,650,1,0,Card,Member
+LM-00557,2026-04-22,Negombo,Fresh Produce,Carrots 500g,230,7,0.05,Cash,Member
+LM-00558,2026-04-22,Colombo,Beverages,Milk Powder 400g,1150,2,0.1,Cash,Member
+LM-00559,2026-04-22,Jaffna,Fresh Produce,Eggs (10 pack),620,4,0,Online,Walk-in
+LM-00560,2026-04-22,Jaffna,Personal Care,Shampoo 180ml,650,6,0,Cash,Walk-in
+LM-00561,2026-04-22,Negombo,Beverages,Ceylon Tea 400g,780,1,0,QR Pay,Walk-in
+LM-00562,2026-04-23,Galle,Fresh Produce,Tomatoes 500g,280,1,0,Card,Walk-in
+LM-00563,2026-04-23,Colombo,Groceries,Wheat Flour 1kg,290,1,0,Cash,Walk-in
+LM-00564,2026-04-23,Colombo,Fresh Produce,Carrots 500g,230,3,0.05,Card,Member
+LM-00565,2026-04-23,Negombo,Fresh Produce,Eggs (10 pack),620,3,0.1,Cash,Member
+LM-00566,2026-04-23,Colombo,Groceries,Sugar 1kg,330,5,0.05,Card,Walk-in
+LM-00567,2026-04-23,Negombo,Beverages,Milk Powder 400g,1150,2,0.1,QR Pay,Member
+LM-00568,2026-04-23,Kandy,Household,Laundry Detergent 1kg,690,1,0,Card,Member
+LM-00569,2026-04-24,Colombo,Fresh Produce,Carrots 500g,230,6,0,Cash,Walk-in
+LM-00570,2026-04-24,Colombo,Fresh Produce,Tomatoes 500g,280,1,0,Online,Walk-in
+LM-00571,2026-04-24,Galle,Groceries,Wheat Flour 1kg,290,1,0,QR Pay,Member
+LM-00572,2026-04-24,Kandy,Beverages,Soft Drink 1.5L,360,3,0.05,Online,Member
+LM-00573,2026-04-25,Kandy,Fresh Produce,Bananas 1kg,350,2,0,Card,Walk-in
+LM-00574,2026-04-25,Galle,Beverages,Ceylon Tea 400g,780,2,0,Card,Walk-in
+LM-00575,2026-04-26,Colombo,Fresh Produce,Eggs (10 pack),620,1,0,Card,Walk-in
+LM-00576,2026-04-26,Galle,Beverages,Milk Powder 400g,1150,1,0,Card,Walk-in
+LM-00577,2026-04-26,Colombo,Beverages,Ceylon Tea 400g,780,4,0.05,Cash,Member
+LM-00578,2026-04-26,Colombo,Household,Laundry Detergent 1kg,690,2,0,QR Pay,Walk-in
+LM-00579,2026-04-27,Colombo,Personal Care,Toothpaste 120g,380,1,0,QR Pay,Walk-in
+LM-00580,2026-04-27,Jaffna,Groceries,Sugar 1kg,330,2,0.05,Card,Walk-in
+LM-00581,2026-04-27,Jaffna,Personal Care,Shampoo 180ml,650,2,0,QR Pay,Walk-in
+LM-00582,2026-04-27,Kandy,Household,Tissue Pack,520,3,0,Cash,Walk-in
+LM-00583,2026-04-27,Colombo,Household,Dish Wash Liquid 500ml,420,2,0.05,Card,Member
+LM-00584,2026-04-27,Colombo,Groceries,Dhal 1kg,420,2,0.1,Online,Member
+LM-00585,2026-04-28,Kandy,Personal Care,Toothpaste 120g,380,1,0,Card,Walk-in
+LM-00586,2026-04-28,Negombo,Beverages,Milk Powder 400g,1150,4,0,Card,Member
+LM-00587,2026-04-28,Negombo,Fresh Produce,Eggs (10 pack),620,2,0.05,Cash,Member
+LM-00588,2026-04-28,Negombo,Household,Laundry Detergent 1kg,690,1,0,Cash,Walk-in
+LM-00589,2026-04-28,Kandy,Groceries,Samba Rice 5kg,1450,2,0,Online,Member
+LM-00590,2026-04-28,Negombo,Groceries,Sugar 1kg,330,1,0,Card,Member
+LM-00591,2026-04-28,Galle,Groceries,Dhal 1kg,420,1,0,Cash,Walk-in
+LM-00592,2026-04-28,Kandy,Fresh Produce,Bananas 1kg,350,1,0,QR Pay,Walk-in
+LM-00593,2026-04-28,Colombo,Household,Laundry Detergent 1kg,690,3,0.05,Cash,Member
+LM-00594,2026-04-28,Jaffna,Fresh Produce,Carrots 500g,230,1,0,Card,Walk-in
+LM-00595,2026-04-29,Colombo,Beverages,Bottled Water 1.5L,150,3,0,Cash,Member
+LM-00596,2026-04-29,Negombo,Beverages,Milk Powder 400g,1150,1,0,Cash,Walk-in
+LM-00597,2026-04-29,Negombo,Fresh Produce,Carrots 500g,230,1,0,Card,Walk-in
+LM-00598,2026-04-29,Colombo,Groceries,Sugar 1kg,330,1,0,Cash,Member
+LM-00599,2026-04-30,Galle,Fresh Produce,Carrots 500g,230,1,0,QR Pay,Member
+LM-00600,2026-04-30,Colombo,Household,Dish Wash Liquid 500ml,420,2,0.05,Card,Member
+LM-00601,2026-04-30,Colombo,Groceries,Wheat Flour 1kg,290,2,0,Cash,Member
+LM-00602,2026-04-30,Jaffna,Fresh Produce,Bananas 1kg,350,1,0.1,QR Pay,Walk-in
+LM-00603,2026-04-30,Kandy,Beverages,Ceylon Tea 400g,780,3,0.05,Card,Member
+LM-00604,2026-05-01,Colombo,Groceries,Sugar 1kg,330,3,0.05,QR Pay,Member
+LM-00605,2026-05-01,Jaffna,Groceries,Wheat Flour 1kg,290,1,0.05,QR Pay,Member
+LM-00606,2026-05-01,Colombo,Fresh Produce,Bananas 1kg,350,1,0.1,Card,Member
+LM-00607,2026-05-01,Colombo,Groceries,Dhal 1kg,420,3,0,Cash,Walk-in
+LM-00608,2026-05-01,Galle,Groceries,Samba Rice 5kg,1450,2,0.05,Cash,Member
+LM-00609,2026-05-02,Kandy,Beverages,Bottled Water 1.5L,150,1,0.05,Cash,Member
+LM-00610,2026-05-02,Kandy,Household,Tissue Pack,520,4,0.05,Card,Member
+LM-00611,2026-05-02,Jaffna,Fresh Produce,Bananas 1kg,350,2,0,Card,Member
+LM-00612,2026-05-02,Colombo,Groceries,Samba Rice 5kg,1450,1,0,Cash,Member
+LM-00613,2026-05-02,Colombo,Fresh Produce,Eggs (10 pack),620,1,0.1,Card,Member
+LM-00614,2026-05-03,Negombo,Fresh Produce,Carrots 500g,230,1,0,Cash,Walk-in
+LM-00615,2026-05-03,Galle,Groceries,Coconut Oil 750ml,980,4,0,Online,Walk-in
+LM-00616,2026-05-03,Galle,Beverages,Ceylon Tea 400g,780,3,0,Cash,Walk-in
+LM-00617,2026-05-04,Jaffna,Groceries,Samba Rice 5kg,1450,1,0.1,Cash,Member
+LM-00618,2026-05-04,Galle,Groceries,Samba Rice 5kg,1450,4,0.05,Card,Walk-in
+LM-00619,2026-05-04,Jaffna,Groceries,Sugar 1kg,330,2,0,QR Pay,Walk-in
+LM-00620,2026-05-04,Kandy,Beverages,Ceylon Tea 400g,780,3,0.05,Cash,Member
+LM-00621,2026-05-04,Negombo,Personal Care,Toothpaste 120g,380,1,0,Cash,Walk-in
+LM-00622,2026-05-04,Kandy,Household,Dish Wash Liquid 500ml,420,1,0,Cash,Walk-in
+LM-00623,2026-05-04,Negombo,Fresh Produce,Bananas 1kg,350,1,0,Cash,Walk-in
+LM-00624,2026-05-04,Galle,Fresh Produce,Tomatoes 500g,280,1,0,Card,Member
+LM-00625,2026-05-05,Jaffna,Groceries,Wheat Flour 1kg,290,3,0,Card,Walk-in
+LM-00626,2026-05-05,Kandy,Household,Laundry Detergent 1kg,690,1,0,Cash,Member
+LM-00627,2026-05-05,Negombo,Personal Care,Toothpaste 120g,380,1,0,Cash,Walk-in
+LM-00628,2026-05-06,Negombo,Groceries,Coconut Oil 750ml,980,1,0.05,Card,Member
+LM-00629,2026-05-06,Kandy,Fresh Produce,Carrots 500g,230,1,0,Card,Walk-in
+LM-00630,2026-05-06,Colombo,Household,Tissue Pack,520,3,0,QR Pay,Walk-in
+LM-00631,2026-05-06,Jaffna,Beverages,Milk Powder 400g,1150,2,0,QR Pay,Walk-in
+LM-00632,2026-05-06,Jaffna,Personal Care,Soap Bar,130,2,0.05,Card,Walk-in
+LM-00633,2026-05-07,Kandy,Groceries,Coconut Oil 750ml,980,2,0.05,QR Pay,Member
+LM-00634,2026-05-07,Colombo,Fresh Produce,Bananas 1kg,350,3,0,Card,Walk-in
+LM-00635,2026-05-07,Kandy,Fresh Produce,Carrots 500g,230,4,0.05,QR Pay,Walk-in
+LM-00636,2026-05-07,Galle,Fresh Produce,Tomatoes 500g,280,1,0.05,Card,Member
+LM-00637,2026-05-08,Negombo,Personal Care,Soap Bar,130,2,0,Card,Member
+LM-00638,2026-05-08,Kandy,Beverages,Milk Powder 400g,1150,1,0,Cash,Member
+LM-00639,2026-05-08,Colombo,Fresh Produce,Eggs (10 pack),620,1,0,Card,Member
+LM-00640,2026-05-08,Negombo,Groceries,Dhal 1kg,420,1,0,Cash,Member
+LM-00641,2026-05-09,Colombo,Fresh Produce,Tomatoes 500g,280,1,0,QR Pay,Member
+LM-00642,2026-05-09,Negombo,Beverages,Soft Drink 1.5L,360,1,0,Card,Walk-in
+LM-00643,2026-05-09,Jaffna,Beverages,Soft Drink 1.5L,360,2,0.1,Cash,Member
+LM-00644,2026-05-09,Galle,Fresh Produce,Carrots 500g,230,2,0,Card,Walk-in
+LM-00645,2026-05-09,Colombo,Groceries,Wheat Flour 1kg,290,2,0,QR Pay,Walk-in
+LM-00646,2026-05-09,Jaffna,Groceries,Dhal 1kg,420,3,0,Cash,Walk-in
+LM-00647,2026-05-09,Colombo,Household,Laundry Detergent 1kg,690,2,0,Card,Member
+LM-00648,2026-05-10,Colombo,Groceries,Coconut Oil 750ml,980,1,0.05,Cash,Member
+LM-00649,2026-05-10,Colombo,Fresh Produce,Eggs (10 pack),620,1,0.05,Cash,Member
+LM-00650,2026-05-11,Colombo,Groceries,Dhal 1kg,420,1,0.05,Cash,Member
+LM-00651,2026-05-11,Colombo,Groceries,Dhal 1kg,420,2,0,Card,Walk-in
+LM-00652,2026-05-11,Galle,Beverages,Bottled Water 1.5L,150,2,0,Cash,Walk-in
+LM-00653,2026-05-11,Kandy,Groceries,Wheat Flour 1kg,290,2,0.05,Card,Walk-in
+LM-00654,2026-05-11,Jaffna,Household,Laundry Detergent 1kg,690,1,0,Cash,Walk-in
+LM-00655,2026-05-11,Negombo,Household,Tissue Pack,520,2,0.05,Cash,Member
+LM-00656,2026-05-12,Galle,Fresh Produce,Carrots 500g,230,4,0,Cash,Member
+LM-00657,2026-05-12,Negombo,Groceries,Wheat Flour 1kg,290,3,0.05,Card,Member
+LM-00658,2026-05-12,Galle,Fresh Produce,Tomatoes 500g,280,2,0.05,QR Pay,Walk-in
+LM-00659,2026-05-13,Negombo,Household,Dish Wash Liquid 500ml,420,1,0,Cash,Walk-in
+LM-00660,2026-05-13,Colombo,Beverages,Soft Drink 1.5L,360,1,0.05,QR Pay,Walk-in
+LM-00661,2026-05-13,Colombo,Fresh Produce,Bananas 1kg,350,6,0,Cash,Walk-in
+LM-00662,2026-05-14,Galle,Groceries,Wheat Flour 1kg,290,1,0,Online,Member
+LM-00663,2026-05-14,Jaffna,Fresh Produce,Bananas 1kg,350,1,0,Card,Member
+LM-00664,2026-05-14,Negombo,Personal Care,Soap Bar,130,2,0.1,Card,Member
+LM-00665,2026-05-15,Jaffna,Fresh Produce,Bananas 1kg,350,3,0,Card,Walk-in
+LM-00666,2026-05-15,Kandy,Groceries,Sugar 1kg,330,2,0,Cash,Member
+LM-00667,2026-05-16,Colombo,Groceries,Wheat Flour 1kg,290,2,0.05,Card,Member
+LM-00668,2026-05-16,Negombo,Beverages,Bottled Water 1.5L,150,2,0.05,Cash,Walk-in
+LM-00669,2026-05-16,Kandy,Household,Dish Wash Liquid 500ml,420,2,0.05,Cash,Member
+LM-00670,2026-05-17,Kandy,Groceries,Coconut Oil 750ml,980,4,0,Card,Walk-in
+LM-00671,2026-05-17,Galle,Fresh Produce,Tomatoes 500g,280,1,0,Cash,Walk-in
+LM-00672,2026-05-17,Galle,Personal Care,Soap Bar,130,2,0,Cash,Member
+LM-00673,2026-05-17,Colombo,Groceries,Sugar 1kg,330,1,0.1,Cash,Walk-in
+LM-00674,2026-05-17,Colombo,Household,Laundry Detergent 1kg,690,3,0.1,Card,Member
+LM-00675,2026-05-17,Galle,Fresh Produce,Carrots 500g,230,8,0,Online,Member
+LM-00676,2026-05-18,Kandy,Personal Care,Soap Bar,130,1,0.1,Cash,Member
+LM-00677,2026-05-18,Galle,Fresh Produce,Eggs (10 pack),620,1,0,Cash,Walk-in
+LM-00678,2026-05-18,Colombo,Beverages,Ceylon Tea 400g,780,1,0.1,Online,Member
+LM-00679,2026-05-18,Colombo,Beverages,Bottled Water 1.5L,150,2,0.05,QR Pay,Member
+LM-00680,2026-05-18,Negombo,Personal Care,Toothpaste 120g,380,1,0,QR Pay,Walk-in
+LM-00681,2026-05-19,Colombo,Groceries,Sugar 1kg,330,1,0,QR Pay,Walk-in
+LM-00682,2026-05-19,Colombo,Beverages,Bottled Water 1.5L,150,3,0.1,QR Pay,Member
+LM-00683,2026-05-19,Kandy,Beverages,Bottled Water 1.5L,150,2,0,Cash,Walk-in
+LM-00684,2026-05-19,Jaffna,Fresh Produce,Eggs (10 pack),620,2,0.05,Cash,Member
+LM-00685,2026-05-20,Colombo,Beverages,Bottled Water 1.5L,150,3,0.05,Card,Member
+LM-00686,2026-05-20,Jaffna,Fresh Produce,Eggs (10 pack),620,2,0,Cash,Member
+LM-00687,2026-05-20,Negombo,Personal Care,Soap Bar,130,2,0,Card,Walk-in
+LM-00688,2026-05-20,Jaffna,Fresh Produce,Tomatoes 500g,280,5,0.05,QR Pay,Walk-in
+LM-00689,2026-05-21,Negombo,Groceries,Wheat Flour 1kg,290,2,0,QR Pay,Walk-in
+LM-00690,2026-05-21,Kandy,Household,Tissue Pack,520,1,0.05,QR Pay,Walk-in
+LM-00691,2026-05-21,Galle,Household,Dish Wash Liquid 500ml,420,2,0,Cash,Walk-in
+LM-00692,2026-05-21,Colombo,Beverages,Ceylon Tea 400g,780,5,0,Cash,Walk-in
+LM-00693,2026-05-21,Jaffna,Household,Tissue Pack,520,3,0.05,Card,Member
+LM-00694,2026-05-22,Kandy,Fresh Produce,Carrots 500g,230,4,0.05,Cash,Member
+LM-00695,2026-05-22,Kandy,Personal Care,Soap Bar,130,1,0.05,Cash,Member
+LM-00696,2026-05-22,Colombo,Fresh Produce,Tomatoes 500g,280,1,0.05,Card,Member
+LM-00697,2026-05-22,Galle,Groceries,Dhal 1kg,420,2,0,Cash,Walk-in
+LM-00698,2026-05-22,Negombo,Groceries,Samba Rice 5kg,1450,1,0,QR Pay,Member
+LM-00699,2026-05-22,Negombo,Groceries,Wheat Flour 1kg,290,4,0,Card,Member
+LM-00700,2026-05-22,Colombo,Personal Care,Toothpaste 120g,380,3,0,Card,Member
+LM-00701,2026-05-23,Colombo,Groceries,Sugar 1kg,330,2,0,Cash,Member
+LM-00702,2026-05-23,Kandy,Household,Dish Wash Liquid 500ml,420,1,0.05,Cash,Member
+LM-00703,2026-05-23,Galle,Beverages,Soft Drink 1.5L,360,3,0.1,Online,Walk-in
+LM-00704,2026-05-23,Galle,Personal Care,Soap Bar,130,1,0.05,Card,Member
+LM-00705,2026-05-23,Colombo,Household,Tissue Pack,520,2,0,Card,Walk-in
+LM-00706,2026-05-23,Kandy,Personal Care,Shampoo 180ml,650,1,0.05,QR Pay,Walk-in
+LM-00707,2026-05-23,Colombo,Fresh Produce,Eggs (10 pack),620,2,0,Cash,Walk-in
+LM-00708,2026-05-24,Colombo,Groceries,Dhal 1kg,420,3,0,Card,Walk-in
+LM-00709,2026-05-24,Negombo,Groceries,Wheat Flour 1kg,290,2,0.05,Cash,Member
+LM-00710,2026-05-24,Negombo,Groceries,Samba Rice 5kg,1450,1,0,Card,Walk-in
+LM-00711,2026-05-24,Negombo,Household,Tissue Pack,520,2,0,Cash,Member
+LM-00712,2026-05-24,Jaffna,Fresh Produce,Eggs (10 pack),620,1,0,Cash,Walk-in
+LM-00713,2026-05-24,Galle,Fresh Produce,Eggs (10 pack),620,1,0.1,Cash,Member
+LM-00714,2026-05-24,Galle,Groceries,Wheat Flour 1kg,290,1,0.1,Card,Member
+LM-00715,2026-05-24,Galle,Fresh Produce,Carrots 500g,230,2,0.05,Online,Walk-in
+LM-00716,2026-05-24,Kandy,Groceries,Dhal 1kg,420,1,0,QR Pay,Walk-in
+LM-00717,2026-05-24,Kandy,Fresh Produce,Eggs (10 pack),620,4,0,Cash,Walk-in
+LM-00718,2026-05-25,Galle,Personal Care,Soap Bar,130,1,0,Cash,Walk-in
+LM-00719,2026-05-25,Colombo,Groceries,Wheat Flour 1kg,290,3,0,Online,Walk-in
+LM-00720,2026-05-26,Negombo,Groceries,Dhal 1kg,420,1,0,Card,Walk-in
+LM-00721,2026-05-26,Kandy,Groceries,Dhal 1kg,420,3,0,Cash,Walk-in
+LM-00722,2026-05-26,Galle,Beverages,Ceylon Tea 400g,780,1,0,Cash,Walk-in
+LM-00723,2026-05-27,Galle,Groceries,Sugar 1kg,330,1,0,Card,Walk-in
+LM-00724,2026-05-27,Negombo,Fresh Produce,Eggs (10 pack),620,1,0,Cash,Walk-in
+LM-00725,2026-05-27,Jaffna,Fresh Produce,Eggs (10 pack),620,1,0,Card,Walk-in
+LM-00726,2026-05-27,Colombo,Beverages,Bottled Water 1.5L,150,3,0,Cash,Walk-in
+LM-00727,2026-05-27,Galle,Fresh Produce,Tomatoes 500g,280,4,0.05,Cash,Member
+LM-00728,2026-05-27,Negombo,Personal Care,Shampoo 180ml,650,3,0,Card,Walk-in
+LM-00729,2026-05-28,Colombo,Household,Laundry Detergent 1kg,690,1,0,Online,Walk-in
+LM-00730,2026-05-28,Negombo,Personal Care,Soap Bar,130,2,0,Card,Walk-in
+LM-00731,2026-05-28,Jaffna,Fresh Produce,Tomatoes 500g,280,2,0,QR Pay,Member
+LM-00732,2026-05-28,Colombo,Personal Care,Shampoo 180ml,650,1,0,Card,Walk-in
+LM-00733,2026-05-28,Galle,Beverages,Soft Drink 1.5L,360,1,0,Card,Member
+LM-00734,2026-05-28,Colombo,Fresh Produce,Eggs (10 pack),620,1,0.05,QR Pay,Member
+LM-00735,2026-05-28,Negombo,Groceries,Dhal 1kg,420,4,0,QR Pay,Walk-in
+LM-00736,2026-05-29,Galle,Fresh Produce,Eggs (10 pack),620,1,0,QR Pay,Walk-in
+LM-00737,2026-05-29,Jaffna,Fresh Produce,Bananas 1kg,350,1,0.05,Card,Member
+LM-00738,2026-05-29,Negombo,Fresh Produce,Bananas 1kg,350,2,0.05,Online,Member
+LM-00739,2026-05-30,Jaffna,Groceries,Coconut Oil 750ml,980,2,0,QR Pay,Walk-in
+LM-00740,2026-05-30,Colombo,Fresh Produce,Tomatoes 500g,280,5,0.1,Cash,Walk-in
+LM-00741,2026-05-30,Negombo,Beverages,Bottled Water 1.5L,150,1,0.1,Online,Member
+LM-00742,2026-05-30,Galle,Fresh Produce,Carrots 500g,230,1,0,Cash,Member
+LM-00743,2026-05-31,Colombo,Beverages,Soft Drink 1.5L,360,1,0,Card,Walk-in
+LM-00744,2026-05-31,Kandy,Groceries,Dhal 1kg,420,1,0,Cash,Member
+LM-00745,2026-05-31,Negombo,Beverages,Soft Drink 1.5L,360,2,0,QR Pay,Member
+LM-00746,2026-05-31,Colombo,Beverages,Ceylon Tea 400g,780,1,0.1,Online,Walk-in
+LM-00747,2026-05-31,Colombo,Household,Dish Wash Liquid 500ml,420,2,0.05,QR Pay,Walk-in
+LM-00748,2026-05-31,Galle,Groceries,Sugar 1kg,330,3,0.1,QR Pay,Member
+LM-00749,2026-05-31,Colombo,Groceries,Sugar 1kg,330,1,0,Card,Walk-in
+LM-00750,2026-05-31,Kandy,Fresh Produce,Bananas 1kg,350,2,0,Card,Walk-in
+LM-00751,2026-05-31,Colombo,Groceries,Sugar 1kg,330,1,0,Card,Walk-in
+LM-00752,2026-06-01,Colombo,Groceries,Samba Rice 5kg,1450,1,0.1,Cash,Member
+LM-00753,2026-06-01,Kandy,Groceries,Sugar 1kg,330,3,0,QR Pay,Walk-in
+LM-00754,2026-06-01,Colombo,Groceries,Wheat Flour 1kg,290,3,0,Online,Walk-in
+LM-00755,2026-06-02,Negombo,Beverages,Ceylon Tea 400g,780,2,0,QR Pay,Walk-in
+LM-00756,2026-06-02,Colombo,Beverages,Soft Drink 1.5L,360,2,0.05,Cash,Member
+LM-00757,2026-06-02,Colombo,Fresh Produce,Tomatoes 500g,280,1,0,Card,Member
+LM-00758,2026-06-02,Colombo,Beverages,Ceylon Tea 400g,780,4,0,QR Pay,Member
+LM-00759,2026-06-02,Colombo,Household,Tissue Pack,520,1,0,Card,Walk-in
+LM-00760,2026-06-02,Colombo,Fresh Produce,Eggs (10 pack),620,3,0,Cash,Member
+LM-00761,2026-06-02,Colombo,Personal Care,Soap Bar,130,1,0,Cash,Member
+LM-00762,2026-06-02,Negombo,Fresh Produce,Carrots 500g,230,2,0,Cash,Walk-in
+LM-00763,2026-06-02,Colombo,Fresh Produce,Bananas 1kg,350,1,0.1,QR Pay,Member
+LM-00764,2026-06-02,Negombo,Beverages,Milk Powder 400g,1150,1,0,QR Pay,Member
+LM-00765,2026-06-02,Galle,Fresh Produce,Eggs (10 pack),620,1,0,Cash,Walk-in
+LM-00766,2026-06-03,Colombo,Household,Laundry Detergent 1kg,690,1,0,QR Pay,Member
+LM-00767,2026-06-03,Kandy,Groceries,Coconut Oil 750ml,980,2,0,Cash,Walk-in
+LM-00768,2026-06-03,Negombo,Beverages,Ceylon Tea 400g,780,8,0,Card,Member
+LM-00769,2026-06-03,Negombo,Groceries,Dhal 1kg,420,2,0,Cash,Walk-in
+LM-00770,2026-06-03,Kandy,Beverages,Soft Drink 1.5L,360,3,0.1,Card,Walk-in
+LM-00771,2026-06-03,Negombo,Fresh Produce,Bananas 1kg,350,1,0,Cash,Walk-in
+LM-00772,2026-06-04,Negombo,Household,Dish Wash Liquid 500ml,420,1,0,QR Pay,Member
+LM-00773,2026-06-04,Jaffna,Fresh Produce,Bananas 1kg,350,1,0,Cash,Walk-in
+LM-00774,2026-06-04,Kandy,Groceries,Dhal 1kg,420,1,0,Cash,Member
+LM-00775,2026-06-04,Galle,Household,Tissue Pack,520,4,0.1,Online,Member
+LM-00776,2026-06-04,Colombo,Personal Care,Shampoo 180ml,650,1,0,Card,Member
+LM-00777,2026-06-04,Kandy,Groceries,Samba Rice 5kg,1450,3,0,Cash,Walk-in
+LM-00778,2026-06-05,Colombo,Groceries,Wheat Flour 1kg,290,2,0,QR Pay,Walk-in
+LM-00779,2026-06-05,Colombo,Beverages,Bottled Water 1.5L,150,4,0,Cash,Member
+LM-00780,2026-06-06,Colombo,Personal Care,Shampoo 180ml,650,2,0,Cash,Walk-in
+LM-00781,2026-06-06,Jaffna,Personal Care,Toothpaste 120g,380,1,0.1,Cash,Walk-in
+LM-00782,2026-06-06,Galle,Groceries,Dhal 1kg,420,1,0.05,QR Pay,Member
+LM-00783,2026-06-06,Negombo,Groceries,Samba Rice 5kg,1450,3,0,Online,Walk-in
+LM-00784,2026-06-06,Galle,Fresh Produce,Carrots 500g,230,2,0,Card,Walk-in
+LM-00785,2026-06-06,Kandy,Personal Care,Toothpaste 120g,380,2,0.05,Cash,Walk-in
+LM-00786,2026-06-06,Colombo,Personal Care,Toothpaste 120g,380,1,0,Card,Walk-in
+LM-00787,2026-06-06,Colombo,Beverages,Bottled Water 1.5L,150,6,0.1,Cash,Member
+LM-00788,2026-06-06,Jaffna,Beverages,Bottled Water 1.5L,150,4,0,Cash,Walk-in
+LM-00789,2026-06-07,Negombo,Fresh Produce,Carrots 500g,230,2,0,Card,Member
+LM-00790,2026-06-07,Galle,Personal Care,Shampoo 180ml,650,1,0,Cash,Walk-in
+LM-00791,2026-06-07,Kandy,Groceries,Samba Rice 5kg,1450,6,0.05,QR Pay,Walk-in
+LM-00792,2026-06-07,Colombo,Fresh Produce,Bananas 1kg,350,1,0,Cash,Member
+LM-00793,2026-06-07,Jaffna,Beverages,Ceylon Tea 400g,780,2,0,Cash,Member
+LM-00794,2026-06-07,Colombo,Groceries,Dhal 1kg,420,5,0.1,QR Pay,Walk-in
+LM-00795,2026-06-07,Colombo,Fresh Produce,Tomatoes 500g,280,1,0,Card,Walk-in
+LM-00796,2026-06-07,Galle,Fresh Produce,Eggs (10 pack),620,2,0,Cash,Walk-in
+LM-00797,2026-06-07,Galle,Fresh Produce,Carrots 500g,230,1,0,Cash,Walk-in
+LM-00798,2026-06-08,Negombo,Personal Care,Soap Bar,130,1,0,QR Pay,Walk-in
+LM-00799,2026-06-08,Negombo,Groceries,Dhal 1kg,420,1,0,Cash,Member
+LM-00800,2026-06-08,Jaffna,Personal Care,Toothpaste 120g,380,3,0,QR Pay,Member
+LM-00801,2026-06-08,Colombo,Fresh Produce,Carrots 500g,230,1,0.05,QR Pay,Member
+LM-00802,2026-06-08,Colombo,Beverages,Bottled Water 1.5L,150,1,0.05,Card,Member
+LM-00803,2026-06-08,Colombo,Groceries,Coconut Oil 750ml,980,9,0,Card,Walk-in
+LM-00804,2026-06-08,Colombo,Groceries,Dhal 1kg,420,3,0,QR Pay,Walk-in
+LM-00805,2026-06-09,Colombo,Fresh Produce,Tomatoes 500g,280,1,0.05,Card,Walk-in
+LM-00806,2026-06-09,Kandy,Groceries,Dhal 1kg,420,2,0,Card,Member
+LM-00807,2026-06-09,Colombo,Personal Care,Shampoo 180ml,650,5,0,Card,Member
+LM-00808,2026-06-09,Galle,Fresh Produce,Tomatoes 500g,280,5,0.1,Cash,Member
+LM-00809,2026-06-10,Jaffna,Fresh Produce,Eggs (10 pack),620,1,0,Cash,Walk-in
+LM-00810,2026-06-10,Kandy,Fresh Produce,Bananas 1kg,350,1,0,Cash,Walk-in
+LM-00811,2026-06-10,Kandy,Fresh Produce,Bananas 1kg,350,1,0.05,Cash,Walk-in
+LM-00812,2026-06-10,Galle,Groceries,Dhal 1kg,420,1,0,QR Pay,Walk-in
+LM-00813,2026-06-11,Kandy,Personal Care,Soap Bar,130,1,0.05,Cash,Walk-in
+LM-00814,2026-06-11,Negombo,Personal Care,Toothpaste 120g,380,2,0,Card,Walk-in
+LM-00815,2026-06-11,Galle,Fresh Produce,Tomatoes 500g,280,3,0,Online,Walk-in
+LM-00816,2026-06-11,Galle,Fresh Produce,Carrots 500g,230,1,0.05,Cash,Member
+LM-00817,2026-06-11,Negombo,Personal Care,Toothpaste 120g,380,2,0,Cash,Member
+LM-00818,2026-06-11,Colombo,Beverages,Ceylon Tea 400g,780,2,0,Card,Walk-in
+LM-00819,2026-06-11,Colombo,Beverages,Ceylon Tea 400g,780,1,0,QR Pay,Member
+LM-00820,2026-06-12,Galle,Groceries,Dhal 1kg,420,2,0.1,Card,Walk-in
+LM-00821,2026-06-12,Galle,Beverages,Soft Drink 1.5L,360,1,0,Cash,Walk-in
+LM-00822,2026-06-13,Kandy,Groceries,Samba Rice 5kg,1450,4,0.05,QR Pay,Member
+LM-00823,2026-06-13,Negombo,Groceries,Dhal 1kg,420,1,0.1,Cash,Member
+LM-00824,2026-06-13,Galle,Personal Care,Toothpaste 120g,380,1,0.05,Card,Walk-in
+LM-00825,2026-06-13,Galle,Fresh Produce,Tomatoes 500g,280,2,0.1,Card,Walk-in
+LM-00826,2026-06-14,Colombo,Beverages,Ceylon Tea 400g,780,1,0,QR Pay,Walk-in
+LM-00827,2026-06-14,Jaffna,Household,Laundry Detergent 1kg,690,1,0.05,QR Pay,Member
+LM-00828,2026-06-14,Colombo,Fresh Produce,Bananas 1kg,350,2,0,Card,Member
+LM-00829,2026-06-14,Kandy,Beverages,Soft Drink 1.5L,360,2,0.05,Card,Member
+LM-00830,2026-06-14,Kandy,Fresh Produce,Tomatoes 500g,280,1,0,Cash,Member
+LM-00831,2026-06-14,Colombo,Fresh Produce,Eggs (10 pack),620,1,0.1,Cash,Walk-in
+LM-00832,2026-06-14,Colombo,Groceries,Sugar 1kg,330,3,0,Cash,Member
+LM-00833,2026-06-15,Negombo,Beverages,Ceylon Tea 400g,780,1,0,Card,Walk-in
+LM-00834,2026-06-15,Jaffna,Beverages,Bottled Water 1.5L,150,2,0,Card,Walk-in
+LM-00835,2026-06-15,Colombo,Groceries,Samba Rice 5kg,1450,2,0,Online,Walk-in
+LM-00836,2026-06-15,Colombo,Fresh Produce,Carrots 500g,230,3,0,Cash,Walk-in
+LM-00837,2026-06-15,Colombo,Household,Dish Wash Liquid 500ml,420,4,0,Card,Walk-in
+LM-00838,2026-06-15,Jaffna,Fresh Produce,Carrots 500g,230,1,0,QR Pay,Walk-in
+LM-00839,2026-06-15,Negombo,Household,Dish Wash Liquid 500ml,420,1,0.05,QR Pay,Member
+LM-00840,2026-06-16,Negombo,Fresh Produce,Tomatoes 500g,280,2,0.1,Cash,Member
+LM-00841,2026-06-16,Negombo,Beverages,Milk Powder 400g,1150,2,0,Card,Walk-in
+LM-00842,2026-06-16,Colombo,Groceries,Dhal 1kg,420,5,0,Cash,Walk-in
+LM-00843,2026-06-16,Galle,Beverages,Milk Powder 400g,1150,1,0,Cash,Walk-in
+LM-00844,2026-06-16,Kandy,Groceries,Wheat Flour 1kg,290,1,0,QR Pay,Member
+LM-00845,2026-06-17,Negombo,Household,Tissue Pack,520,1,0,Online,Member
+LM-00846,2026-06-17,Negombo,Groceries,Samba Rice 5kg,1450,6,0,Card,Walk-in
+LM-00847,2026-06-17,Galle,Fresh Produce,Eggs (10 pack),620,1,0,Card,Member
+LM-00848,2026-06-17,Colombo,Beverages,Bottled Water 1.5L,150,1,0,Card,Walk-in
+LM-00849,2026-06-17,Negombo,Beverages,Soft Drink 1.5L,360,5,0.05,Card,Member
+LM-00850,2026-06-18,Jaffna,Groceries,Samba Rice 5kg,1450,2,0,QR Pay,Walk-in
+LM-00851,2026-06-18,Colombo,Groceries,Sugar 1kg,330,10,0,Cash,Walk-in
+LM-00852,2026-06-18,Kandy,Household,Dish Wash Liquid 500ml,420,1,0.05,Card,Member
+LM-00853,2026-06-18,Colombo,Groceries,Samba Rice 5kg,1450,2,0,Card,Walk-in
+LM-00854,2026-06-18,Negombo,Fresh Produce,Bananas 1kg,350,1,0,Card,Walk-in
+LM-00855,2026-06-18,Colombo,Personal Care,Toothpaste 120g,380,1,0.05,Card,Walk-in
+LM-00856,2026-06-18,Kandy,Fresh Produce,Carrots 500g,230,1,0,Cash,Member
+LM-00857,2026-06-19,Jaffna,Beverages,Soft Drink 1.5L,360,1,0,QR Pay,Member
+LM-00858,2026-06-19,Colombo,Fresh Produce,Eggs (10 pack),620,5,0,Card,Walk-in
+LM-00859,2026-06-19,Colombo,Groceries,Wheat Flour 1kg,290,1,0,Card,Walk-in
+LM-00860,2026-06-19,Colombo,Beverages,Ceylon Tea 400g,780,2,0,Online,Member
+LM-00861,2026-06-20,Jaffna,Beverages,Soft Drink 1.5L,360,3,0.05,Card,Walk-in
+LM-00862,2026-06-20,Colombo,Beverages,Soft Drink 1.5L,360,2,0.1,Cash,Member
+LM-00863,2026-06-20,Jaffna,Beverages,Bottled Water 1.5L,150,1,0,Online,Walk-in
+LM-00864,2026-06-20,Kandy,Fresh Produce,Tomatoes 500g,280,4,0.05,Cash,Member
+LM-00865,2026-06-20,Colombo,Groceries,Samba Rice 5kg,1450,1,0,Cash,Walk-in
+LM-00866,2026-06-21,Colombo,Personal Care,Shampoo 180ml,650,1,0,Card,Member
+LM-00867,2026-06-21,Colombo,Household,Tissue Pack,520,1,0,Cash,Walk-in
+LM-00868,2026-06-21,Kandy,Fresh Produce,Eggs (10 pack),620,1,0.1,Cash,Member
+LM-00869,2026-06-21,Jaffna,Groceries,Dhal 1kg,420,1,0.1,Cash,Member
+LM-00870,2026-06-22,Colombo,Groceries,Samba Rice 5kg,1450,2,0,Card,Walk-in
+LM-00871,2026-06-22,Negombo,Groceries,Dhal 1kg,420,5,0,Cash,Walk-in
+LM-00872,2026-06-22,Colombo,Beverages,Ceylon Tea 400g,780,1,0.05,Cash,Walk-in
+LM-00873,2026-06-23,Kandy,Personal Care,Shampoo 180ml,650,2,0,QR Pay,Walk-in
+LM-00874,2026-06-23,Negombo,Personal Care,Soap Bar,130,1,0,QR Pay,Walk-in
+LM-00875,2026-06-24,Negombo,Household,Dish Wash Liquid 500ml,420,2,0.1,Cash,Member
+LM-00876,2026-06-24,Galle,Groceries,Dhal 1kg,420,3,0,Cash,Member
+LM-00877,2026-06-24,Colombo,Groceries,Sugar 1kg,330,2,0,Cash,Walk-in
+LM-00878,2026-06-25,Kandy,Personal Care,Toothpaste 120g,380,2,0,QR Pay,Walk-in
+LM-00879,2026-06-25,Colombo,Groceries,Coconut Oil 750ml,980,2,0,Cash,Walk-in
+LM-00880,2026-06-25,Kandy,Groceries,Sugar 1kg,330,3,0.05,Cash,Member
+LM-00881,2026-06-25,Colombo,Groceries,Dhal 1kg,420,1,0,Card,Walk-in
+LM-00882,2026-06-25,Colombo,Groceries,Coconut Oil 750ml,980,4,0,QR Pay,Member
+LM-00883,2026-06-25,Colombo,Groceries,Coconut Oil 750ml,980,2,0,QR Pay,Member
+LM-00884,2026-06-26,Negombo,Fresh Produce,Bananas 1kg,350,2,0,Card,Walk-in
+LM-00885,2026-06-26,Colombo,Beverages,Ceylon Tea 400g,780,3,0,Cash,Walk-in
+LM-00886,2026-06-27,Colombo,Fresh Produce,Carrots 500g,230,4,0,Cash,Walk-in
+LM-00887,2026-06-27,Galle,Beverages,Bottled Water 1.5L,150,2,0.05,Online,Member
+LM-00888,2026-06-27,Colombo,Groceries,Sugar 1kg,330,5,0,Card,Walk-in
+LM-00889,2026-06-27,Jaffna,Groceries,Wheat Flour 1kg,290,1,0,Cash,Walk-in
+LM-00890,2026-06-28,Galle,Groceries,Samba Rice 5kg,1450,1,0,Online,Member
+LM-00891,2026-06-29,Colombo,Groceries,Wheat Flour 1kg,290,1,0.05,QR Pay,Walk-in
+LM-00892,2026-06-29,Galle,Beverages,Bottled Water 1.5L,150,6,0,QR Pay,Walk-in
+LM-00893,2026-06-29,Galle,Groceries,Dhal 1kg,420,2,0.05,Card,Member
+LM-00894,2026-06-30,Kandy,Groceries,Dhal 1kg,420,1,0,Card,Member
+LM-00895,2026-06-30,Colombo,Household,Tissue Pack,520,1,0,QR Pay,Walk-in
+LM-00896,2026-06-30,Colombo,Beverages,Soft Drink 1.5L,360,2,0.05,Cash,Walk-in
+LM-00897,2026-06-30,Kandy,Personal Care,Toothpaste 120g,380,1,0,Cash,Walk-in
+LM-00898,2026-06-30,Negombo,Beverages,Soft Drink 1.5L,360,1,0,Cash,Walk-in
+LM-00899,2026-07-01,Kandy,Groceries,Dhal 1kg,420,3,0.05,QR Pay,Walk-in
+LM-00900,2026-07-01,Kandy,Household,Laundry Detergent 1kg,690,3,0.05,Cash,Member
+LM-00901,2026-07-01,Colombo,Fresh Produce,Bananas 1kg,350,3,0,QR Pay,Walk-in
+LM-00902,2026-07-02,Kandy,Fresh Produce,Bananas 1kg,350,3,0,Card,Walk-in
+LM-00903,2026-07-02,Colombo,Groceries,Samba Rice 5kg,1450,1,0.05,QR Pay,Walk-in
+LM-00904,2026-07-02,Colombo,Fresh Produce,Eggs (10 pack),620,3,0.1,Cash,Member
+LM-00905,2026-07-02,Colombo,Groceries,Dhal 1kg,420,2,0,Cash,Walk-in
+LM-00906,2026-07-02,Colombo,Personal Care,Soap Bar,130,3,0,Cash,Walk-in
+LM-00907,2026-07-02,Jaffna,Fresh Produce,Bananas 1kg,350,1,0,QR Pay,Member
+LM-00908,2026-07-03,Colombo,Groceries,Dhal 1kg,420,1,0,Card,Member
+LM-00909,2026-07-04,Kandy,Personal Care,Toothpaste 120g,380,1,0.1,Card,Member
+LM-00910,2026-07-04,Jaffna,Groceries,Wheat Flour 1kg,290,3,0,QR Pay,Walk-in
+LM-00911,2026-07-04,Kandy,Beverages,Bottled Water 1.5L,150,1,0.05,Card,Walk-in
+LM-00912,2026-07-05,Colombo,Groceries,Sugar 1kg,330,1,0,Card,Walk-in
+LM-00913,2026-07-05,Colombo,Beverages,Soft Drink 1.5L,360,1,0,Cash,Member
+LM-00914,2026-07-05,Kandy,Groceries,Samba Rice 5kg,1450,1,0,Cash,Walk-in
+LM-00915,2026-07-05,Negombo,Household,Dish Wash Liquid 500ml,420,2,0,QR Pay,Walk-in
+LM-00916,2026-07-05,Galle,Beverages,Ceylon Tea 400g,780,1,0.05,Card,Walk-in
+LM-00917,2026-07-05,Kandy,Groceries,Coconut Oil 750ml,980,1,0,Card,Walk-in
+LM-00918,2026-07-05,Colombo,Beverages,Ceylon Tea 400g,780,1,0,Cash,Walk-in
+LM-00919,2026-07-05,Negombo,Beverages,Soft Drink 1.5L,360,1,0,Cash,Walk-in
+LM-00920,2026-07-06,Galle,Household,Dish Wash Liquid 500ml,420,1,0.1,Cash,Member
+LM-00921,2026-07-06,Colombo,Groceries,Coconut Oil 750ml,980,1,0.05,QR Pay,Walk-in
+LM-00922,2026-07-06,Colombo,Fresh Produce,Tomatoes 500g,280,1,0,Card,Walk-in
+LM-00923,2026-07-07,Jaffna,Fresh Produce,Tomatoes 500g,280,1,0,Cash,Member
+LM-00924,2026-07-07,Jaffna,Groceries,Sugar 1kg,330,1,0,Cash,Walk-in
+LM-00925,2026-07-07,Galle,Groceries,Wheat Flour 1kg,290,1,0,QR Pay,Walk-in
+LM-00926,2026-07-08,Galle,Beverages,Bottled Water 1.5L,150,1,0,Cash,Member
+LM-00927,2026-07-08,Kandy,Personal Care,Soap Bar,130,1,0,Cash,Member
+LM-00928,2026-07-08,Colombo,Personal Care,Toothpaste 120g,380,3,0.1,Cash,Member
+LM-00929,2026-07-08,Colombo,Beverages,Ceylon Tea 400g,780,1,0,QR Pay,Walk-in
+LM-00930,2026-07-08,Colombo,Household,Tissue Pack,520,3,0,QR Pay,Walk-in
+LM-00931,2026-07-08,Galle,Fresh Produce,Carrots 500g,230,2,0.05,Card,Walk-in
+LM-00932,2026-07-08,Jaffna,Beverages,Bottled Water 1.5L,150,1,0,Card,Member
+LM-00933,2026-07-09,Galle,Personal Care,Shampoo 180ml,650,2,0,Cash,Walk-in
+LM-00934,2026-07-09,Negombo,Personal Care,Shampoo 180ml,650,3,0.05,Cash,Member
+LM-00935,2026-07-09,Colombo,Groceries,Wheat Flour 1kg,290,1,0,Card,Walk-in
+LM-00936,2026-07-09,Galle,Beverages,Soft Drink 1.5L,360,4,0,Online,Walk-in
+LM-00937,2026-07-09,Kandy,Groceries,Sugar 1kg,330,1,0,Cash,Walk-in
+LM-00938,2026-07-10,Kandy,Beverages,Bottled Water 1.5L,150,1,0,Cash,Walk-in
+LM-00939,2026-07-10,Colombo,Groceries,Sugar 1kg,330,1,0,Cash,Walk-in
+LM-00940,2026-07-11,Jaffna,Fresh Produce,Carrots 500g,230,1,0,Cash,Walk-in
+LM-00941,2026-07-11,Negombo,Fresh Produce,Carrots 500g,230,1,0,Cash,Walk-in
+LM-00942,2026-07-11,Galle,Personal Care,Soap Bar,130,1,0,Card,Walk-in
+LM-00943,2026-07-11,Colombo,Fresh Produce,Eggs (10 pack),620,4,0,Cash,Member
+LM-00944,2026-07-11,Kandy,Personal Care,Soap Bar,130,1,0.05,QR Pay,Walk-in
+LM-00945,2026-07-11,Colombo,Groceries,Samba Rice 5kg,1450,1,0.05,Card,Walk-in
+LM-00946,2026-07-11,Kandy,Personal Care,Soap Bar,130,2,0.1,QR Pay,Walk-in
+LM-00947,2026-07-12,Jaffna,Groceries,Dhal 1kg,420,1,0,Cash,Member
+LM-00948,2026-07-12,Colombo,Beverages,Soft Drink 1.5L,360,1,0.1,QR Pay,Member
+LM-00949,2026-07-12,Negombo,Groceries,Coconut Oil 750ml,980,1,0,QR Pay,Member
+LM-00950,2026-07-12,Galle,Groceries,Sugar 1kg,330,2,0,Card,Walk-in
+LM-00951,2026-07-12,Colombo,Personal Care,Soap Bar,130,3,0.1,Cash,Walk-in
+LM-00952,2026-07-12,Kandy,Beverages,Bottled Water 1.5L,150,2,0,QR Pay,Walk-in
+LM-00953,2026-07-13,Kandy,Groceries,Coconut Oil 750ml,980,3,0,Cash,Member
+LM-00954,2026-07-13,Colombo,Personal Care,Toothpaste 120g,380,3,0.05,Card,Member
+LM-00955,2026-07-14,Galle,Groceries,Sugar 1kg,330,4,0,Cash,Walk-in
+LM-00956,2026-07-14,Jaffna,Household,Laundry Detergent 1kg,690,1,0,Card,Walk-in
+LM-00957,2026-07-14,Colombo,Personal Care,Soap Bar,130,2,0,Cash,Member
+LM-00958,2026-07-14,Negombo,Groceries,Sugar 1kg,330,3,0.1,Cash,Walk-in
+LM-00959,2026-07-15,Kandy,Fresh Produce,Eggs (10 pack),620,1,0,Card,Walk-in
+LM-00960,2026-07-15,Kandy,Fresh Produce,Tomatoes 500g,280,3,0,QR Pay,Member
+LM-00961,2026-07-15,Colombo,Beverages,Soft Drink 1.5L,360,1,0,Card,Member
+LM-00962,2026-07-15,Colombo,Beverages,Soft Drink 1.5L,360,1,0,Cash,Walk-in
+LM-00963,2026-07-15,Colombo,Beverages,Ceylon Tea 400g,780,1,0,Cash,Walk-in
+LM-00964,2026-07-16,Colombo,Household,Laundry Detergent 1kg,690,1,0,Card,Walk-in
+LM-00965,2026-07-16,Negombo,Beverages,Bottled Water 1.5L,150,2,0,QR Pay,Member
+LM-00966,2026-07-16,Jaffna,Groceries,Coconut Oil 750ml,980,1,0.1,QR Pay,Member
+LM-00967,2026-07-16,Jaffna,Fresh Produce,Tomatoes 500g,280,3,0,Card,Member
+LM-00968,2026-07-17,Colombo,Personal Care,Shampoo 180ml,650,1,0.05,Online,Member
+LM-00969,2026-07-17,Colombo,Fresh Produce,Carrots 500g,230,2,0,Cash,Walk-in
+LM-00970,2026-07-17,Negombo,Fresh Produce,Carrots 500g,230,1,0,Cash,Walk-in
+LM-00971,2026-07-17,Negombo,Personal Care,Toothpaste 120g,380,1,0,Card,Member
+LM-00972,2026-07-17,Negombo,Personal Care,Toothpaste 120g,380,3,0,Cash,Walk-in
+LM-00973,2026-07-17,Jaffna,Fresh Produce,Eggs (10 pack),620,1,0,Cash,Walk-in
+LM-00974,2026-07-17,Colombo,Household,Dish Wash Liquid 500ml,420,1,0,Cash,Walk-in
+LM-00975,2026-07-18,Galle,Household,Dish Wash Liquid 500ml,420,1,0,QR Pay,Walk-in
+LM-00976,2026-07-18,Galle,Fresh Produce,Bananas 1kg,350,2,0,Card,Member
+LM-00977,2026-07-18,Colombo,Beverages,Ceylon Tea 400g,780,2,0,Cash,Member
+LM-00978,2026-07-18,Jaffna,Groceries,Dhal 1kg,420,2,0.05,Cash,Member
+LM-00979,2026-07-19,Colombo,Fresh Produce,Eggs (10 pack),620,1,0.05,Cash,Member
+LM-00980,2026-07-19,Colombo,Fresh Produce,Carrots 500g,230,1,0,Cash,Walk-in
+LM-00981,2026-07-19,Galle,Beverages,Bottled Water 1.5L,150,1,0,Cash,Member
+LM-00982,2026-07-19,Colombo,Personal Care,Shampoo 180ml,650,2,0,QR Pay,Walk-in
+LM-00983,2026-07-19,Colombo,Fresh Produce,Carrots 500g,230,1,0.05,Card,Walk-in
+LM-00984,2026-07-19,Jaffna,Fresh Produce,Tomatoes 500g,280,1,0,QR Pay,Walk-in
+LM-00985,2026-07-19,Kandy,Groceries,Dhal 1kg,420,1,0,Cash,Walk-in
+LM-00986,2026-07-19,Colombo,Fresh Produce,Bananas 1kg,350,4,0,Card,Member
+LM-00987,2026-07-20,Colombo,Groceries,Dhal 1kg,420,3,0,Online,Walk-in
+LM-00988,2026-07-20,Kandy,Groceries,Dhal 1kg,420,1,0,Cash,Walk-in
+LM-00989,2026-07-20,Negombo,Groceries,Wheat Flour 1kg,290,2,0,Cash,Walk-in
+LM-00990,2026-07-20,Galle,Beverages,Milk Powder 400g,1150,1,0,QR Pay,Walk-in
+LM-00991,2026-07-20,Colombo,Groceries,Dhal 1kg,420,1,0,Cash,Member
+LM-00992,2026-07-20,Colombo,Fresh Produce,Bananas 1kg,350,4,0,Cash,Walk-in
+LM-00993,2026-07-21,Galle,Fresh Produce,Eggs (10 pack),620,1,0,Cash,Walk-in
+LM-00994,2026-07-21,Kandy,Beverages,Milk Powder 400g,1150,1,0.05,Cash,Member
+LM-00995,2026-07-21,Galle,Groceries,Dhal 1kg,420,1,0,Card,Walk-in
+LM-00996,2026-07-22,Galle,Household,Tissue Pack,520,5,0.05,Cash,Walk-in
+LM-00997,2026-07-22,Kandy,Fresh Produce,Eggs (10 pack),620,1,0.1,Card,Member
+LM-00998,2026-07-22,Colombo,Groceries,Samba Rice 5kg,1450,2,0,Card,Walk-in
+LM-00999,2026-07-22,Colombo,Fresh Produce,Carrots 500g,230,1,0.05,Card,Walk-in
+LM-01000,2026-07-22,Kandy,Beverages,Bottled Water 1.5L,150,1,0,Online,Walk-in
+LM-01001,2026-07-22,Galle,Groceries,Dhal 1kg,420,1,0.1,QR Pay,Walk-in
+LM-01002,2026-07-22,Negombo,Fresh Produce,Bananas 1kg,350,1,0.1,Card,Walk-in
+LM-01003,2026-07-23,Galle,Groceries,Dhal 1kg,420,2,0.1,Cash,Member
+LM-01004,2026-07-23,Jaffna,Fresh Produce,Tomatoes 500g,280,1,0,QR Pay,Member
+LM-01005,2026-07-23,Kandy,Personal Care,Shampoo 180ml,650,1,0,Card,Member
+LM-01006,2026-07-24,Galle,Beverages,Milk Powder 400g,1150,1,0,Cash,Walk-in
+LM-01007,2026-07-24,Jaffna,Personal Care,Soap Bar,130,1,0,Online,Member
+LM-01008,2026-07-24,Colombo,Groceries,Wheat Flour 1kg,290,1,0,QR Pay,Walk-in
+LM-01009,2026-07-24,Kandy,Groceries,Wheat Flour 1kg,290,3,0,Cash,Walk-in
+LM-01010,2026-07-24,Kandy,Household,Laundry Detergent 1kg,690,3,0,Cash,Walk-in
+LM-01011,2026-07-25,Jaffna,Groceries,Dhal 1kg,420,2,0.05,Card,Member
+LM-01012,2026-07-25,Kandy,Groceries,Coconut Oil 750ml,980,1,0,QR Pay,Walk-in
+LM-01013,2026-07-25,Negombo,Fresh Produce,Eggs (10 pack),620,1,0.1,Cash,Member
+LM-01014,2026-07-25,Colombo,Fresh Produce,Eggs (10 pack),620,3,0,Cash,Member
+LM-01015,2026-07-25,Colombo,Household,Laundry Detergent 1kg,690,2,0.05,Cash,Member
+LM-01016,2026-07-25,Colombo,Groceries,Dhal 1kg,420,2,0.1,Card,Member
+LM-01017,2026-07-25,Colombo,Fresh Produce,Tomatoes 500g,280,1,0,QR Pay,Member
+LM-01018,2026-07-25,Jaffna,Fresh Produce,Carrots 500g,230,2,0,Cash,Walk-in
+LM-01019,2026-07-25,Negombo,Groceries,Wheat Flour 1kg,290,6,0.05,Card,Member
+LM-01020,2026-07-25,Kandy,Household,Dish Wash Liquid 500ml,420,1,0.05,Cash,Walk-in
+LM-01021,2026-07-26,Negombo,Personal Care,Soap Bar,130,1,0.1,Cash,Member
+LM-01022,2026-07-26,Kandy,Fresh Produce,Eggs (10 pack),620,1,0,Online,Member
+LM-01023,2026-07-26,Galle,Beverages,Milk Powder 400g,1150,2,0,Card,Walk-in
+LM-01024,2026-07-26,Galle,Groceries,Sugar 1kg,330,1,0,Card,Walk-in
+LM-01025,2026-07-27,Negombo,Beverages,Soft Drink 1.5L,360,2,0,Card,Member
+LM-01026,2026-07-27,Kandy,Personal Care,Soap Bar,130,1,0,Cash,Member
+LM-01027,2026-07-27,Kandy,Beverages,Soft Drink 1.5L,360,3,0,Cash,Walk-in
+LM-01028,2026-07-27,Negombo,Groceries,Samba Rice 5kg,1450,1,0,Card,Member
+LM-01029,2026-07-27,Colombo,Fresh Produce,Eggs (10 pack),620,3,0,Cash,Member
+LM-01030,2026-07-28,Negombo,Personal Care,Soap Bar,130,2,0,Cash,Member
+LM-01031,2026-07-28,Colombo,Fresh Produce,Carrots 500g,230,2,0,QR Pay,Member
+LM-01032,2026-07-28,Kandy,Groceries,Coconut Oil 750ml,980,3,0.05,Card,Member
+LM-01033,2026-07-29,Kandy,Groceries,Dhal 1kg,420,1,0.05,Card,Member
+LM-01034,2026-07-29,Jaffna,Household,Tissue Pack,520,1,0.05,Card,Member
+LM-01035,2026-07-30,Kandy,Beverages,Ceylon Tea 400g,780,2,0.05,Cash,Member
+LM-01036,2026-07-30,Negombo,Groceries,Wheat Flour 1kg,290,2,0,Cash,Walk-in
+LM-01037,2026-07-30,Galle,Fresh Produce,Tomatoes 500g,280,4,0.05,Card,Member
+LM-01038,2026-07-30,Galle,Groceries,Sugar 1kg,330,3,0,Card,Walk-in
+LM-01039,2026-07-30,Colombo,Groceries,Sugar 1kg,330,2,0.05,Card,Member
+LM-01040,2026-07-31,Jaffna,Beverages,Ceylon Tea 400g,780,2,0.05,Cash,Walk-in
+LM-01041,2026-08-01,Colombo,Fresh Produce,Tomatoes 500g,280,1,0,Cash,Member
+LM-01042,2026-08-01,Galle,Personal Care,Toothpaste 120g,380,1,0.05,Card,Walk-in
+LM-01043,2026-08-01,Galle,Household,Laundry Detergent 1kg,690,1,0.05,Card,Member
+LM-01044,2026-08-01,Negombo,Beverages,Milk Powder 400g,1150,2,0,QR Pay,Member
+LM-01045,2026-08-01,Kandy,Fresh Produce,Eggs (10 pack),620,2,0.1,Card,Member
+LM-01046,2026-08-01,Colombo,Fresh Produce,Carrots 500g,230,1,0.05,QR Pay,Member
+LM-01047,2026-08-01,Kandy,Groceries,Sugar 1kg,330,1,0,Card,Walk-in
+LM-01048,2026-08-02,Galle,Household,Tissue Pack,520,3,0.05,Cash,Member
+LM-01049,2026-08-02,Jaffna,Groceries,Wheat Flour 1kg,290,1,0,QR Pay,Member
+LM-01050,2026-08-02,Colombo,Beverages,Soft Drink 1.5L,360,3,0,Cash,Member
+LM-01051,2026-08-02,Negombo,Fresh Produce,Eggs (10 pack),620,1,0,QR Pay,Walk-in
+LM-01052,2026-08-02,Colombo,Personal Care,Soap Bar,130,2,0,Card,Member
+LM-01053,2026-08-02,Galle,Fresh Produce,Carrots 500g,230,1,0,Cash,Member
+LM-01054,2026-08-02,Colombo,Groceries,Wheat Flour 1kg,290,1,0,Online,Member
+LM-01055,2026-08-03,Kandy,Beverages,Bottled Water 1.5L,150,3,0,Cash,Walk-in
+LM-01056,2026-08-03,Kandy,Groceries,Sugar 1kg,330,1,0,QR Pay,Member
+LM-01057,2026-08-03,Colombo,Beverages,Ceylon Tea 400g,780,1,0.1,Cash,Walk-in
+LM-01058,2026-08-03,Kandy,Fresh Produce,Tomatoes 500g,280,1,0,Card,Member
+LM-01059,2026-08-03,Galle,Beverages,Milk Powder 400g,1150,5,0,Cash,Walk-in
+LM-01060,2026-08-03,Negombo,Personal Care,Toothpaste 120g,380,1,0,Cash,Member
+LM-01061,2026-08-03,Negombo,Beverages,Ceylon Tea 400g,780,1,0,Cash,Member
+LM-01062,2026-08-03,Negombo,Fresh Produce,Eggs (10 pack),620,3,0.05,QR Pay,Member
+LM-01063,2026-08-04,Colombo,Fresh Produce,Tomatoes 500g,280,4,0,Card,Walk-in
+LM-01064,2026-08-04,Colombo,Personal Care,Shampoo 180ml,650,1,0,Cash,Member
+LM-01065,2026-08-04,Negombo,Groceries,Dhal 1kg,420,3,0,Cash,Member
+LM-01066,2026-08-05,Colombo,Beverages,Ceylon Tea 400g,780,2,0.1,Card,Walk-in
+LM-01067,2026-08-05,Colombo,Groceries,Samba Rice 5kg,1450,2,0.1,Cash,Walk-in
+LM-01068,2026-08-05,Jaffna,Personal Care,Shampoo 180ml,650,2,0,Card,Member
+LM-01069,2026-08-05,Colombo,Groceries,Dhal 1kg,420,4,0,Cash,Member
+LM-01070,2026-08-05,Galle,Fresh Produce,Bananas 1kg,350,1,0,Cash,Walk-in
+LM-01071,2026-08-06,Colombo,Beverages,Bottled Water 1.5L,150,2,0,Cash,Member
+LM-01072,2026-08-06,Colombo,Fresh Produce,Carrots 500g,230,2,0,Online,Walk-in
+LM-01073,2026-08-06,Colombo,Fresh Produce,Eggs (10 pack),620,1,0,Cash,Member
+LM-01074,2026-08-06,Negombo,Groceries,Wheat Flour 1kg,290,1,0,QR Pay,Walk-in
+LM-01075,2026-08-06,Galle,Groceries,Coconut Oil 750ml,980,2,0.1,QR Pay,Member
+LM-01076,2026-08-06,Kandy,Beverages,Soft Drink 1.5L,360,2,0,Cash,Walk-in
+LM-01077,2026-08-07,Kandy,Groceries,Coconut Oil 750ml,980,1,0.05,Cash,Member
+LM-01078,2026-08-07,Colombo,Groceries,Dhal 1kg,420,1,0,QR Pay,Member
+LM-01079,2026-08-07,Negombo,Groceries,Coconut Oil 750ml,980,1,0,QR Pay,Walk-in
+LM-01080,2026-08-07,Galle,Fresh Produce,Eggs (10 pack),620,2,0,Online,Walk-in
+LM-01081,2026-08-07,Colombo,Personal Care,Shampoo 180ml,650,4,0,Cash,Member
+LM-01082,2026-08-08,Kandy,Fresh Produce,Tomatoes 500g,280,8,0,Card,Walk-in
+LM-01083,2026-08-08,Colombo,Groceries,Wheat Flour 1kg,290,2,0,QR Pay,Walk-in
+LM-01084,2026-08-08,Kandy,Groceries,Sugar 1kg,330,3,0,Card,Walk-in
+LM-01085,2026-08-08,Colombo,Beverages,Soft Drink 1.5L,360,3,0,Cash,Member
+LM-01086,2026-08-08,Kandy,Fresh Produce,Carrots 500g,230,2,0,Cash,Walk-in
+LM-01087,2026-08-08,Kandy,Beverages,Milk Powder 400g,1150,3,0,Cash,Member
+LM-01088,2026-08-08,Kandy,Fresh Produce,Eggs (10 pack),620,4,0,Cash,Walk-in
+LM-01089,2026-08-09,Galle,Household,Laundry Detergent 1kg,690,1,0.05,Card,Walk-in
+LM-01090,2026-08-09,Negombo,Personal Care,Toothpaste 120g,380,3,0,Card,Walk-in
+LM-01091,2026-08-09,Negombo,Groceries,Dhal 1kg,420,2,0.1,Card,Walk-in
+LM-01092,2026-08-09,Jaffna,Personal Care,Soap Bar,130,1,0.1,Cash,Walk-in
+LM-01093,2026-08-09,Negombo,Fresh Produce,Carrots 500g,230,4,0,QR Pay,Walk-in
+LM-01094,2026-08-09,Galle,Fresh Produce,Eggs (10 pack),620,1,0,Card,Member
+LM-01095,2026-08-10,Jaffna,Household,Tissue Pack,520,2,0,Cash,Walk-in
+LM-01096,2026-08-10,Kandy,Household,Dish Wash Liquid 500ml,420,1,0.1,Card,Walk-in
+LM-01097,2026-08-10,Negombo,Personal Care,Soap Bar,130,3,0,Cash,Walk-in
+LM-01098,2026-08-10,Jaffna,Personal Care,Toothpaste 120g,380,2,0,Cash,Member
+LM-01099,2026-08-11,Jaffna,Groceries,Wheat Flour 1kg,290,2,0,Cash,Walk-in
+LM-01100,2026-08-11,Colombo,Beverages,Ceylon Tea 400g,780,2,0.1,Cash,Walk-in
+LM-01101,2026-08-12,Colombo,Fresh Produce,Eggs (10 pack),620,3,0,Card,Member
+LM-01102,2026-08-12,Kandy,Beverages,Bottled Water 1.5L,150,3,0,QR Pay,Member
+LM-01103,2026-08-12,Colombo,Fresh Produce,Eggs (10 pack),620,1,0,QR Pay,Walk-in
+LM-01104,2026-08-12,Negombo,Beverages,Ceylon Tea 400g,780,1,0,Cash,Walk-in
+LM-01105,2026-08-12,Kandy,Beverages,Bottled Water 1.5L,150,1,0,Cash,Member
+LM-01106,2026-08-12,Colombo,Fresh Produce,Carrots 500g,230,1,0.05,Card,Member
+LM-01107,2026-08-13,Jaffna,Groceries,Samba Rice 5kg,1450,4,0,QR Pay,Walk-in
+LM-01108,2026-08-13,Jaffna,Personal Care,Shampoo 180ml,650,1,0,QR Pay,Walk-in
+LM-01109,2026-08-14,Kandy,Beverages,Bottled Water 1.5L,150,1,0,Card,Walk-in
+LM-01110,2026-08-14,Colombo,Beverages,Ceylon Tea 400g,780,1,0.05,Cash,Member
+LM-01111,2026-08-14,Galle,Groceries,Sugar 1kg,330,2,0.05,Cash,Member
+LM-01112,2026-08-14,Galle,Household,Tissue Pack,520,1,0,Cash,Member
+LM-01113,2026-08-14,Kandy,Groceries,Sugar 1kg,330,3,0,Cash,Member
+LM-01114,2026-08-14,Jaffna,Groceries,Dhal 1kg,420,1,0,Card,Member
+LM-01115,2026-08-14,Negombo,Groceries,Dhal 1kg,420,2,0,Card,Walk-in
+LM-01116,2026-08-15,Jaffna,Fresh Produce,Bananas 1kg,350,1,0,QR Pay,Walk-in
+LM-01117,2026-08-15,Jaffna,Fresh Produce,Eggs (10 pack),620,3,0,Cash,Walk-in
+LM-01118,2026-08-15,Negombo,Groceries,Dhal 1kg,420,4,0,Card,Walk-in
+LM-01119,2026-08-15,Galle,Groceries,Dhal 1kg,420,1,0,Cash,Member
+LM-01120,2026-08-16,Colombo,Personal Care,Soap Bar,130,5,0,Online,Member
+LM-01121,2026-08-16,Colombo,Personal Care,Shampoo 180ml,650,2,0,Cash,Walk-in
+LM-01122,2026-08-16,Kandy,Groceries,Samba Rice 5kg,1450,1,0.05,Cash,Member
+LM-01123,2026-08-17,Colombo,Personal Care,Soap Bar,130,7,0.05,Cash,Member
+LM-01124,2026-08-17,Jaffna,Fresh Produce,Carrots 500g,230,1,0,Cash,Member
+LM-01125,2026-08-17,Kandy,Groceries,Dhal 1kg,420,1,0,Online,Walk-in
+LM-01126,2026-08-18,Galle,Beverages,Bottled Water 1.5L,150,5,0.05,QR Pay,Walk-in
+LM-01127,2026-08-18,Negombo,Groceries,Samba Rice 5kg,1450,1,0,Cash,Member
+LM-01128,2026-08-18,Negombo,Groceries,Samba Rice 5kg,1450,1,0,Cash,Walk-in
+LM-01129,2026-08-18,Galle,Groceries,Coconut Oil 750ml,980,5,0.1,Online,Member
+LM-01130,2026-08-18,Galle,Groceries,Samba Rice 5kg,1450,2,0,Cash,Walk-in
+LM-01131,2026-08-19,Negombo,Household,Tissue Pack,520,2,0.05,Cash,Walk-in
+LM-01132,2026-08-19,Colombo,Beverages,Bottled Water 1.5L,150,3,0,Cash,Walk-in
+LM-01133,2026-08-19,Negombo,Fresh Produce,Carrots 500g,230,1,0,Card,Member
+LM-01134,2026-08-19,Colombo,Fresh Produce,Tomatoes 500g,280,4,0,Card,Walk-in
+LM-01135,2026-08-20,Kandy,Fresh Produce,Carrots 500g,230,1,0,Cash,Walk-in
+LM-01136,2026-08-20,Jaffna,Groceries,Dhal 1kg,420,6,0,Card,Member
+LM-01137,2026-08-20,Jaffna,Beverages,Soft Drink 1.5L,360,3,0,QR Pay,Walk-in
+LM-01138,2026-08-20,Jaffna,Personal Care,Toothpaste 120g,380,1,0,Card,Walk-in
+LM-01139,2026-08-20,Kandy,Household,Laundry Detergent 1kg,690,1,0,Cash,Walk-in
+LM-01140,2026-08-20,Kandy,Groceries,Wheat Flour 1kg,290,3,0.1,Card,Member
+LM-01141,2026-08-21,Kandy,Groceries,Dhal 1kg,420,1,0.05,Cash,Walk-in
+LM-01142,2026-08-21,Kandy,Groceries,Dhal 1kg,420,7,0.05,Card,Member
+LM-01143,2026-08-21,Colombo,Beverages,Bottled Water 1.5L,150,3,0,QR Pay,Member
+LM-01144,2026-08-21,Colombo,Groceries,Sugar 1kg,330,1,0,Cash,Walk-in
+LM-01145,2026-08-21,Colombo,Fresh Produce,Eggs (10 pack),620,1,0,QR Pay,Walk-in
+LM-01146,2026-08-21,Kandy,Fresh Produce,Bananas 1kg,350,4,0.1,Card,Member
+LM-01147,2026-08-21,Colombo,Beverages,Milk Powder 400g,1150,3,0,Cash,Walk-in
+LM-01148,2026-08-22,Negombo,Household,Tissue Pack,520,1,0,Cash,Walk-in
+LM-01149,2026-08-22,Colombo,Groceries,Samba Rice 5kg,1450,1,0.1,Cash,Walk-in
+LM-01150,2026-08-23,Kandy,Household,Dish Wash Liquid 500ml,420,1,0,Cash,Walk-in
+LM-01151,2026-08-23,Jaffna,Fresh Produce,Carrots 500g,230,3,0.05,Cash,Walk-in
+LM-01152,2026-08-23,Negombo,Personal Care,Soap Bar,130,1,0,Card,Walk-in
+LM-01153,2026-08-23,Kandy,Beverages,Ceylon Tea 400g,780,1,0,QR Pay,Walk-in
+LM-01154,2026-08-23,Jaffna,Beverages,Ceylon Tea 400g,780,2,0,Cash,Walk-in
+LM-01155,2026-08-24,Kandy,Fresh Produce,Carrots 500g,230,1,0,Cash,Member
+LM-01156,2026-08-24,Galle,Groceries,Sugar 1kg,330,6,0,Online,Member
+LM-01157,2026-08-24,Colombo,Groceries,Sugar 1kg,330,1,0,Cash,Walk-in
+LM-01158,2026-08-24,Kandy,Beverages,Soft Drink 1.5L,360,1,0.05,Card,Member
+LM-01159,2026-08-24,Colombo,Groceries,Samba Rice 5kg,1450,1,0,Card,Walk-in
+LM-01160,2026-08-25,Negombo,Groceries,Sugar 1kg,330,3,0,Cash,Walk-in
+LM-01161,2026-08-25,Negombo,Groceries,Wheat Flour 1kg,290,1,0,Cash,Walk-in
+LM-01162,2026-08-25,Kandy,Fresh Produce,Eggs (10 pack),620,2,0.05,Card,Walk-in
+LM-01163,2026-08-25,Colombo,Groceries,Dhal 1kg,420,3,0,Card,Member
+LM-01164,2026-08-25,Galle,Fresh Produce,Carrots 500g,230,1,0,Cash,Walk-in
+LM-01165,2026-08-25,Colombo,Fresh Produce,Tomatoes 500g,280,2,0,Cash,Walk-in
+LM-01166,2026-08-25,Galle,Beverages,Ceylon Tea 400g,780,2,0.05,Cash,Member
+LM-01167,2026-08-25,Jaffna,Fresh Produce,Eggs (10 pack),620,1,0,Card,Walk-in
+LM-01168,2026-08-26,Jaffna,Groceries,Sugar 1kg,330,1,0.05,QR Pay,Member
+LM-01169,2026-08-26,Negombo,Household,Tissue Pack,520,2,0.1,Cash,Member
+LM-01170,2026-08-26,Negombo,Groceries,Dhal 1kg,420,2,0,Cash,Walk-in
+LM-01171,2026-08-26,Galle,Beverages,Milk Powder 400g,1150,2,0,Cash,Walk-in
+LM-01172,2026-08-26,Colombo,Personal Care,Toothpaste 120g,380,2,0,Cash,Member
+LM-01173,2026-08-26,Colombo,Personal Care,Soap Bar,130,1,0.1,Cash,Member
+LM-01174,2026-08-27,Jaffna,Groceries,Coconut Oil 750ml,980,3,0,Card,Walk-in
+LM-01175,2026-08-27,Galle,Groceries,Sugar 1kg,330,3,0,QR Pay,Member
+LM-01176,2026-08-27,Kandy,Beverages,Bottled Water 1.5L,150,1,0.1,QR Pay,Member
+LM-01177,2026-08-27,Colombo,Groceries,Sugar 1kg,330,2,0,Card,Member
+LM-01178,2026-08-27,Negombo,Groceries,Wheat Flour 1kg,290,4,0,Online,Walk-in
+LM-01179,2026-08-28,Negombo,Beverages,Soft Drink 1.5L,360,2,0,Card,Walk-in
+LM-01180,2026-08-28,Colombo,Fresh Produce,Carrots 500g,230,1,0.05,Online,Member
+LM-01181,2026-08-28,Negombo,Household,Laundry Detergent 1kg,690,1,0.05,Cash,Walk-in
+LM-01182,2026-08-29,Kandy,Personal Care,Toothpaste 120g,380,1,0,Online,Walk-in
+LM-01183,2026-08-29,Colombo,Groceries,Sugar 1kg,330,1,0.05,QR Pay,Member
+LM-01184,2026-08-29,Colombo,Personal Care,Toothpaste 120g,380,1,0,Cash,Walk-in
+LM-01185,2026-08-29,Galle,Groceries,Sugar 1kg,330,1,0,Card,Walk-in
+LM-01186,2026-08-29,Kandy,Groceries,Dhal 1kg,420,1,0,QR Pay,Walk-in
+LM-01187,2026-08-30,Galle,Fresh Produce,Eggs (10 pack),620,1,0.05,Cash,Walk-in
+LM-01188,2026-08-30,Galle,Household,Dish Wash Liquid 500ml,420,2,0,Card,Walk-in
+LM-01189,2026-08-30,Colombo,Beverages,Soft Drink 1.5L,360,2,0,Cash,Walk-in
+LM-01190,2026-08-30,Colombo,Groceries,Wheat Flour 1kg,290,1,0,Online,Walk-in
+LM-01191,2026-08-30,Galle,Fresh Produce,Bananas 1kg,350,2,0,QR Pay,Member
+LM-01192,2026-08-30,Galle,Groceries,Samba Rice 5kg,1450,2,0,QR Pay,Walk-in
+LM-01193,2026-08-30,Jaffna,Fresh Produce,Eggs (10 pack),620,1,0,Cash,Walk-in
+LM-01194,2026-08-30,Colombo,Beverages,Soft Drink 1.5L,360,1,0,Card,Member
+LM-01195,2026-08-30,Kandy,Household,Dish Wash Liquid 500ml,420,2,0.1,Cash,Walk-in
+LM-01196,2026-08-30,Jaffna,Beverages,Bottled Water 1.5L,150,2,0,Card,Member
+LM-01197,2026-09-01,Colombo,Personal Care,Soap Bar,130,1,0,Cash,Member
+LM-01198,2026-09-01,Kandy,Groceries,Dhal 1kg,420,3,0.05,Online,Member
+LM-01199,2026-09-01,Galle,Groceries,Sugar 1kg,330,1,0,Cash,Walk-in
+LM-01200,2026-09-01,Kandy,Fresh Produce,Bananas 1kg,350,4,0.05,Cash,Walk-in
+LM-01201,2026-09-01,Kandy,Beverages,Ceylon Tea 400g,780,1,0,Cash,Walk-in
+LM-01202,2026-09-01,Colombo,Groceries,Dhal 1kg,420,1,0,QR Pay,Walk-in
+LM-01203,2026-09-02,Negombo,Groceries,Wheat Flour 1kg,290,1,0.05,Cash,Walk-in
+LM-01204,2026-09-02,Colombo,Personal Care,Toothpaste 120g,380,1,0,Card,Walk-in
+LM-01205,2026-09-02,Colombo,Beverages,Ceylon Tea 400g,780,1,0,Card,Member
+LM-01206,2026-09-02,Galle,Fresh Produce,Eggs (10 pack),620,1,0,Cash,Walk-in
+LM-01207,2026-09-03,Jaffna,Fresh Produce,Carrots 500g,230,2,0.05,Cash,Member
+LM-01208,2026-09-03,Colombo,Beverages,Soft Drink 1.5L,360,1,0,Cash,Walk-in
+LM-01209,2026-09-03,Jaffna,Groceries,Sugar 1kg,330,1,0,Card,Walk-in
+LM-01210,2026-09-04,Kandy,Groceries,Wheat Flour 1kg,290,6,0.05,Cash,Member
+LM-01211,2026-09-04,Jaffna,Groceries,Coconut Oil 750ml,980,1,0,Card,Member
+LM-01212,2026-09-04,Colombo,Household,Laundry Detergent 1kg,690,6,0,Card,Walk-in
+LM-01213,2026-09-04,Kandy,Fresh Produce,Tomatoes 500g,280,1,0,Cash,Walk-in
+LM-01214,2026-09-04,Kandy,Household,Tissue Pack,520,1,0,Cash,Member
+LM-01215,2026-09-04,Jaffna,Household,Dish Wash Liquid 500ml,420,1,0,QR Pay,Walk-in
+LM-01216,2026-09-05,Kandy,Groceries,Dhal 1kg,420,1,0,Online,Walk-in
+LM-01217,2026-09-05,Galle,Personal Care,Shampoo 180ml,650,1,0.05,Online,Walk-in
+LM-01218,2026-09-06,Colombo,Personal Care,Toothpaste 120g,380,1,0,Card,Member
+LM-01219,2026-09-06,Jaffna,Fresh Produce,Tomatoes 500g,280,2,0,Cash,Walk-in
+LM-01220,2026-09-06,Galle,Groceries,Dhal 1kg,420,4,0,Cash,Walk-in
+LM-01221,2026-09-06,Negombo,Fresh Produce,Bananas 1kg,350,1,0.05,Cash,Member
+LM-01222,2026-09-06,Kandy,Fresh Produce,Eggs (10 pack),620,1,0,Card,Member
+LM-01223,2026-09-07,Kandy,Beverages,Ceylon Tea 400g,780,2,0.05,Cash,Member
+LM-01224,2026-09-07,Colombo,Household,Tissue Pack,520,1,0,Card,Walk-in
+LM-01225,2026-09-07,Kandy,Groceries,Wheat Flour 1kg,290,2,0,Card,Walk-in
+LM-01226,2026-09-08,Kandy,Beverages,Bottled Water 1.5L,150,1,0.05,Cash,Walk-in
+LM-01227,2026-09-08,Colombo,Personal Care,Shampoo 180ml,650,1,0,QR Pay,Walk-in
+LM-01228,2026-09-08,Kandy,Beverages,Ceylon Tea 400g,780,3,0,Cash,Member
+LM-01229,2026-09-08,Negombo,Personal Care,Toothpaste 120g,380,3,0,Cash,Member
+LM-01230,2026-09-09,Negombo,Fresh Produce,Tomatoes 500g,280,1,0,Cash,Walk-in
+LM-01231,2026-09-09,Galle,Groceries,Dhal 1kg,420,5,0,Cash,Walk-in
+LM-01232,2026-09-09,Kandy,Fresh Produce,Tomatoes 500g,280,1,0.05,QR Pay,Member
+LM-01233,2026-09-09,Colombo,Beverages,Ceylon Tea 400g,780,3,0,Cash,Walk-in
+LM-01234,2026-09-10,Colombo,Fresh Produce,Carrots 500g,230,1,0.05,Card,Walk-in
+LM-01235,2026-09-10,Kandy,Fresh Produce,Eggs (10 pack),620,2,0.05,Cash,Member
+LM-01236,2026-09-10,Kandy,Fresh Produce,Eggs (10 pack),620,4,0.05,Card,Walk-in
+LM-01237,2026-09-10,Kandy,Beverages,Ceylon Tea 400g,780,1,0.1,Cash,Member
+LM-01238,2026-09-10,Galle,Groceries,Wheat Flour 1kg,290,1,0.05,Cash,Walk-in
+LM-01239,2026-09-11,Kandy,Household,Dish Wash Liquid 500ml,420,3,0.05,Cash,Walk-in
+LM-01240,2026-09-11,Jaffna,Beverages,Milk Powder 400g,1150,3,0,Cash,Walk-in
+LM-01241,2026-09-11,Kandy,Groceries,Wheat Flour 1kg,290,1,0,QR Pay,Member
+LM-01242,2026-09-11,Colombo,Fresh Produce,Tomatoes 500g,280,2,0,Cash,Walk-in
+LM-01243,2026-09-11,Colombo,Beverages,Ceylon Tea 400g,780,1,0.1,Card,Member
+LM-01244,2026-09-11,Galle,Groceries,Samba Rice 5kg,1450,4,0.1,Card,Member
+LM-01245,2026-09-11,Galle,Groceries,Sugar 1kg,330,1,0,Cash,Walk-in
+LM-01246,2026-09-12,Jaffna,Beverages,Bottled Water 1.5L,150,4,0.1,Card,Member
+LM-01247,2026-09-12,Colombo,Groceries,Dhal 1kg,420,1,0,Cash,Walk-in
+LM-01248,2026-09-12,Negombo,Fresh Produce,Bananas 1kg,350,2,0.05,Cash,Member
+LM-01249,2026-09-12,Colombo,Personal Care,Toothpaste 120g,380,2,0,Online,Walk-in
+LM-01250,2026-09-12,Negombo,Beverages,Bottled Water 1.5L,150,1,0,Cash,Member
+LM-01251,2026-09-12,Galle,Personal Care,Soap Bar,130,6,0,Cash,Member
+LM-01252,2026-09-13,Kandy,Fresh Produce,Bananas 1kg,350,2,0,Card,Walk-in
+LM-01253,2026-09-13,Galle,Beverages,Bottled Water 1.5L,150,2,0,Online,Member
+LM-01254,2026-09-13,Colombo,Household,Tissue Pack,520,1,0,Cash,Walk-in
+LM-01255,2026-09-13,Negombo,Beverages,Bottled Water 1.5L,150,1,0,QR Pay,Member
+LM-01256,2026-09-13,Colombo,Personal Care,Shampoo 180ml,650,1,0,Card,Member
+LM-01257,2026-09-13,Galle,Groceries,Dhal 1kg,420,1,0,QR Pay,Member
+LM-01258,2026-09-13,Negombo,Household,Tissue Pack,520,3,0,Card,Member
+LM-01259,2026-09-14,Galle,Fresh Produce,Eggs (10 pack),620,2,0,Cash,Member
+LM-01260,2026-09-14,Galle,Fresh Produce,Tomatoes 500g,280,4,0,QR Pay,Member
+LM-01261,2026-09-14,Negombo,Household,Dish Wash Liquid 500ml,420,1,0.1,Card,Member
+LM-01262,2026-09-14,Galle,Beverages,Bottled Water 1.5L,150,1,0,Card,Walk-in
+LM-01263,2026-09-15,Colombo,Groceries,Wheat Flour 1kg,290,4,0,Card,Walk-in
+LM-01264,2026-09-15,Negombo,Household,Laundry Detergent 1kg,690,1,0.05,QR Pay,Walk-in
+LM-01265,2026-09-15,Negombo,Groceries,Sugar 1kg,330,1,0,Cash,Member
+LM-01266,2026-09-15,Kandy,Beverages,Soft Drink 1.5L,360,2,0,Cash,Member
+LM-01267,2026-09-15,Galle,Beverages,Ceylon Tea 400g,780,7,0.05,Card,Member
+LM-01268,2026-09-16,Jaffna,Groceries,Samba Rice 5kg,1450,2,0,QR Pay,Walk-in
+LM-01269,2026-09-16,Galle,Beverages,Soft Drink 1.5L,360,1,0,Card,Walk-in
+LM-01270,2026-09-16,Negombo,Household,Dish Wash Liquid 500ml,420,2,0,Card,Member
+LM-01271,2026-09-16,Jaffna,Fresh Produce,Eggs (10 pack),620,2,0,Cash,Walk-in
+LM-01272,2026-09-17,Colombo,Household,Tissue Pack,520,3,0,Card,Member
+LM-01273,2026-09-17,Colombo,Groceries,Dhal 1kg,420,1,0,Card,Walk-in
+LM-01274,2026-09-17,Colombo,Fresh Produce,Carrots 500g,230,1,0.05,Card,Member
+LM-01275,2026-09-17,Galle,Fresh Produce,Carrots 500g,230,5,0.05,Card,Member
+LM-01276,2026-09-17,Kandy,Beverages,Ceylon Tea 400g,780,7,0,QR Pay,Walk-in
+LM-01277,2026-09-18,Jaffna,Groceries,Sugar 1kg,330,1,0,Cash,Walk-in
+LM-01278,2026-09-18,Colombo,Beverages,Soft Drink 1.5L,360,1,0,Cash,Walk-in
+LM-01279,2026-09-18,Galle,Groceries,Wheat Flour 1kg,290,1,0,QR Pay,Walk-in
+LM-01280,2026-09-20,Colombo,Household,Dish Wash Liquid 500ml,420,3,0,Card,Member
+LM-01281,2026-09-20,Galle,Beverages,Milk Powder 400g,1150,1,0,Card,Member
+LM-01282,2026-09-20,Jaffna,Household,Laundry Detergent 1kg,690,2,0,QR Pay,Member
+LM-01283,2026-09-20,Kandy,Groceries,Samba Rice 5kg,1450,4,0.05,Card,Walk-in
+LM-01284,2026-09-20,Galle,Groceries,Coconut Oil 750ml,980,1,0.1,Cash,Member
+LM-01285,2026-09-20,Negombo,Beverages,Soft Drink 1.5L,360,1,0,Cash,Walk-in
+LM-01286,2026-09-21,Negombo,Personal Care,Toothpaste 120g,380,2,0,Cash,Walk-in
+LM-01287,2026-09-21,Negombo,Groceries,Coconut Oil 750ml,980,1,0.1,Card,Member
+LM-01288,2026-09-21,Colombo,Fresh Produce,Tomatoes 500g,280,7,0,Cash,Member
+LM-01289,2026-09-22,Colombo,Personal Care,Shampoo 180ml,650,2,0,Cash,Walk-in
+LM-01290,2026-09-22,Galle,Fresh Produce,Tomatoes 500g,280,1,0.05,Card,Member
+LM-01291,2026-09-22,Jaffna,Fresh Produce,Carrots 500g,230,3,0.1,Cash,Member
+LM-01292,2026-09-23,Jaffna,Beverages,Bottled Water 1.5L,150,1,0.1,Cash,Member
+LM-01293,2026-09-23,Galle,Beverages,Bottled Water 1.5L,150,1,0,Card,Walk-in
+LM-01294,2026-09-23,Kandy,Personal Care,Toothpaste 120g,380,2,0,Cash,Walk-in
+LM-01295,2026-09-23,Colombo,Beverages,Bottled Water 1.5L,150,1,0,QR Pay,Walk-in
+LM-01296,2026-09-23,Kandy,Groceries,Wheat Flour 1kg,290,1,0,Cash,Member
+LM-01297,2026-09-23,Kandy,Beverages,Milk Powder 400g,1150,1,0,QR Pay,Walk-in
+LM-01298,2026-09-24,Kandy,Groceries,Samba Rice 5kg,1450,1,0,Cash,Walk-in
+LM-01299,2026-09-24,Jaffna,Beverages,Bottled Water 1.5L,150,1,0.1,QR Pay,Member
+LM-01300,2026-09-24,Negombo,Fresh Produce,Tomatoes 500g,280,1,0,QR Pay,Walk-in
+LM-01301,2026-09-24,Jaffna,Fresh Produce,Carrots 500g,230,1,0,Cash,Member
+LM-01302,2026-09-24,Negombo,Personal Care,Toothpaste 120g,380,1,0,Online,Walk-in
+LM-01303,2026-09-24,Kandy,Personal Care,Shampoo 180ml,650,2,0,Card,Walk-in
+LM-01304,2026-09-24,Colombo,Groceries,Sugar 1kg,330,1,0,Card,Member
+LM-01305,2026-09-25,Kandy,Beverages,Bottled Water 1.5L,150,1,0.05,Cash,Member
+LM-01306,2026-09-25,Colombo,Groceries,Samba Rice 5kg,1450,1,0,Cash,Member
+LM-01307,2026-09-25,Jaffna,Fresh Produce,Tomatoes 500g,280,1,0,Online,Walk-in
+LM-01308,2026-09-25,Kandy,Beverages,Bottled Water 1.5L,150,1,0,Cash,Walk-in
+LM-01309,2026-09-25,Negombo,Personal Care,Toothpaste 120g,380,1,0,Card,Member
+LM-01310,2026-09-26,Colombo,Personal Care,Soap Bar,130,5,0,Cash,Walk-in
+LM-01311,2026-09-26,Galle,Groceries,Coconut Oil 750ml,980,2,0.05,QR Pay,Member
+LM-01312,2026-09-26,Galle,Household,Tissue Pack,520,1,0,Card,Member
+LM-01313,2026-09-26,Kandy,Household,Tissue Pack,520,2,0.05,Cash,Member
+LM-01314,2026-09-27,Galle,Personal Care,Soap Bar,130,2,0,QR Pay,Walk-in
+LM-01315,2026-09-27,Negombo,Fresh Produce,Bananas 1kg,350,1,0.1,Cash,Walk-in
+LM-01316,2026-09-27,Negombo,Personal Care,Soap Bar,130,2,0,QR Pay,Walk-in
+LM-01317,2026-09-27,Colombo,Beverages,Bottled Water 1.5L,150,3,0,Card,Member
+LM-01318,2026-09-27,Kandy,Personal Care,Soap Bar,130,1,0,Online,Walk-in
+LM-01319,2026-09-27,Kandy,Groceries,Wheat Flour 1kg,290,2,0.05,Cash,Member
+LM-01320,2026-09-28,Colombo,Personal Care,Soap Bar,130,1,0.1,Cash,Member
+LM-01321,2026-09-28,Negombo,Fresh Produce,Eggs (10 pack),620,5,0.05,Cash,Member
+LM-01322,2026-09-28,Galle,Groceries,Wheat Flour 1kg,290,1,0.1,Card,Walk-in
+LM-01323,2026-09-28,Kandy,Groceries,Dhal 1kg,420,3,0,Card,Member
+LM-01324,2026-09-28,Jaffna,Personal Care,Toothpaste 120g,380,2,0,Cash,Walk-in
+LM-01325,2026-09-28,Negombo,Beverages,Ceylon Tea 400g,780,1,0,Cash,Walk-in
+LM-01326,2026-09-29,Jaffna,Fresh Produce,Tomatoes 500g,280,3,0,QR Pay,Walk-in
+LM-01327,2026-09-29,Negombo,Groceries,Dhal 1kg,420,3,0,QR Pay,Walk-in
+LM-01328,2026-09-30,Colombo,Groceries,Wheat Flour 1kg,290,1,0,Card,Member
+LM-01329,2026-09-30,Kandy,Fresh Produce,Eggs (10 pack),620,3,0,Card,Walk-in
+LM-01330,2026-09-30,Kandy,Fresh Produce,Carrots 500g,230,1,0,Online,Walk-in
+LM-01331,2026-09-30,Jaffna,Groceries,Coconut Oil 750ml,980,1,0.05,Cash,Member
+LM-01332,2026-09-30,Kandy,Fresh Produce,Carrots 500g,230,1,0,Cash,Member
+LM-01333,2026-09-30,Kandy,Fresh Produce,Eggs (10 pack),620,1,0,Cash,Walk-in
+LM-01334,2026-10-01,Colombo,Personal Care,Soap Bar,130,1,0.05,Card,Member
+LM-01335,2026-10-01,Negombo,Beverages,Bottled Water 1.5L,150,3,0.1,Cash,Member
+LM-01336,2026-10-01,Galle,Beverages,Bottled Water 1.5L,150,1,0.1,QR Pay,Walk-in
+LM-01337,2026-10-01,Colombo,Groceries,Wheat Flour 1kg,290,1,0,Card,Member
+LM-01338,2026-10-01,Galle,Personal Care,Toothpaste 120g,380,2,0,Card,Walk-in
+LM-01339,2026-10-02,Negombo,Household,Dish Wash Liquid 500ml,420,1,0,Cash,Walk-in
+LM-01340,2026-10-02,Jaffna,Fresh Produce,Bananas 1kg,350,6,0,QR Pay,Member
+LM-01341,2026-10-02,Galle,Beverages,Milk Powder 400g,1150,2,0.1,Cash,Member
+LM-01342,2026-10-02,Negombo,Personal Care,Soap Bar,130,1,0,QR Pay,Walk-in
+LM-01343,2026-10-02,Jaffna,Groceries,Coconut Oil 750ml,980,1,0.05,QR Pay,Walk-in
+LM-01344,2026-10-03,Negombo,Fresh Produce,Eggs (10 pack),620,2,0.05,Cash,Walk-in
+LM-01345,2026-10-03,Colombo,Personal Care,Toothpaste 120g,380,5,0.05,Cash,Member
+LM-01346,2026-10-03,Kandy,Household,Laundry Detergent 1kg,690,1,0.05,Cash,Member
+LM-01347,2026-10-03,Colombo,Household,Dish Wash Liquid 500ml,420,2,0.1,Card,Member
+LM-01348,2026-10-03,Jaffna,Beverages,Milk Powder 400g,1150,1,0.05,Cash,Member
+LM-01349,2026-10-03,Colombo,Groceries,Wheat Flour 1kg,290,4,0,Cash,Walk-in
+LM-01350,2026-10-03,Negombo,Personal Care,Shampoo 180ml,650,2,0,QR Pay,Member
+LM-01351,2026-10-04,Colombo,Fresh Produce,Carrots 500g,230,4,0,Card,Walk-in
+LM-01352,2026-10-04,Colombo,Groceries,Wheat Flour 1kg,290,2,0,Cash,Walk-in
+LM-01353,2026-10-04,Kandy,Fresh Produce,Tomatoes 500g,280,1,0.05,Cash,Walk-in
+LM-01354,2026-10-04,Colombo,Personal Care,Toothpaste 120g,380,2,0.05,Cash,Member
+LM-01355,2026-10-04,Kandy,Groceries,Dhal 1kg,420,1,0,Card,Walk-in
+LM-01356,2026-10-04,Negombo,Fresh Produce,Eggs (10 pack),620,4,0,QR Pay,Walk-in
+LM-01357,2026-10-04,Negombo,Beverages,Soft Drink 1.5L,360,3,0,Cash,Walk-in
+LM-01358,2026-10-05,Colombo,Beverages,Bottled Water 1.5L,150,2,0.05,Cash,Walk-in
+LM-01359,2026-10-05,Negombo,Beverages,Soft Drink 1.5L,360,3,0,Card,Walk-in
+LM-01360,2026-10-05,Negombo,Beverages,Soft Drink 1.5L,360,1,0,QR Pay,Walk-in
+LM-01361,2026-10-06,Negombo,Beverages,Bottled Water 1.5L,150,2,0.1,QR Pay,Walk-in
+LM-01362,2026-10-06,Colombo,Personal Care,Soap Bar,130,1,0.1,QR Pay,Walk-in
+LM-01363,2026-10-06,Kandy,Groceries,Sugar 1kg,330,2,0,Cash,Member
+LM-01364,2026-10-06,Jaffna,Groceries,Wheat Flour 1kg,290,2,0,QR Pay,Member
+LM-01365,2026-10-06,Galle,Beverages,Bottled Water 1.5L,150,1,0.05,Cash,Walk-in
+LM-01366,2026-10-06,Jaffna,Groceries,Wheat Flour 1kg,290,2,0,Card,Walk-in
+LM-01367,2026-10-07,Negombo,Household,Tissue Pack,520,1,0,Card,Member
+LM-01368,2026-10-07,Colombo,Groceries,Dhal 1kg,420,6,0,Online,Walk-in
+LM-01369,2026-10-07,Galle,Household,Tissue Pack,520,1,0,Cash,Walk-in
+LM-01370,2026-10-07,Jaffna,Fresh Produce,Carrots 500g,230,1,0.05,Cash,Member
+LM-01371,2026-10-08,Colombo,Fresh Produce,Tomatoes 500g,280,1,0,Cash,Member
+LM-01372,2026-10-08,Colombo,Beverages,Bottled Water 1.5L,150,1,0.05,QR Pay,Walk-in
+LM-01373,2026-10-08,Colombo,Beverages,Soft Drink 1.5L,360,2,0,QR Pay,Walk-in
+LM-01374,2026-10-08,Negombo,Groceries,Sugar 1kg,330,2,0,Cash,Walk-in
+LM-01375,2026-10-08,Kandy,Fresh Produce,Tomatoes 500g,280,1,0.1,Cash,Member
+LM-01376,2026-10-08,Colombo,Beverages,Milk Powder 400g,1150,1,0,Cash,Walk-in
+LM-01377,2026-10-09,Negombo,Fresh Produce,Bananas 1kg,350,2,0.05,Card,Member
+LM-01378,2026-10-09,Negombo,Personal Care,Toothpaste 120g,380,1,0,Cash,Walk-in
+LM-01379,2026-10-09,Colombo,Groceries,Sugar 1kg,330,1,0.1,Card,Member
+LM-01380,2026-10-09,Colombo,Groceries,Sugar 1kg,330,1,0.05,QR Pay,Member
+LM-01381,2026-10-09,Kandy,Beverages,Ceylon Tea 400g,780,6,0,Cash,Member
+LM-01382,2026-10-10,Colombo,Household,Laundry Detergent 1kg,690,1,0,Cash,Member
+LM-01383,2026-10-10,Colombo,Groceries,Dhal 1kg,420,1,0,Card,Walk-in
+LM-01384,2026-10-10,Kandy,Beverages,Milk Powder 400g,1150,2,0,Card,Walk-in
+LM-01385,2026-10-10,Kandy,Groceries,Dhal 1kg,420,1,0,Card,Member
+LM-01386,2026-10-11,Colombo,Groceries,Dhal 1kg,420,3,0,Cash,Member
+LM-01387,2026-10-11,Negombo,Beverages,Soft Drink 1.5L,360,1,0,Card,Member
+LM-01388,2026-10-11,Colombo,Groceries,Samba Rice 5kg,1450,2,0.05,Card,Member
+LM-01389,2026-10-11,Jaffna,Fresh Produce,Eggs (10 pack),620,2,0.05,Cash,Walk-in
+LM-01390,2026-10-11,Galle,Beverages,Bottled Water 1.5L,150,1,0,QR Pay,Member
+LM-01391,2026-10-12,Kandy,Beverages,Ceylon Tea 400g,780,3,0,Cash,Walk-in
+LM-01392,2026-10-12,Jaffna,Personal Care,Shampoo 180ml,650,1,0,Cash,Member
+LM-01393,2026-10-12,Negombo,Groceries,Dhal 1kg,420,2,0,Cash,Member
+LM-01394,2026-10-12,Colombo,Personal Care,Shampoo 180ml,650,1,0.1,Card,Member
+LM-01395,2026-10-12,Kandy,Groceries,Samba Rice 5kg,1450,2,0,Card,Walk-in
+LM-01396,2026-10-12,Negombo,Fresh Produce,Carrots 500g,230,5,0.05,QR Pay,Member
+LM-01397,2026-10-12,Jaffna,Beverages,Soft Drink 1.5L,360,2,0.05,Online,Walk-in
+LM-01398,2026-10-13,Galle,Fresh Produce,Carrots 500g,230,4,0,Card,Member
+LM-01399,2026-10-13,Kandy,Groceries,Coconut Oil 750ml,980,1,0,Cash,Walk-in
+LM-01400,2026-10-13,Kandy,Groceries,Samba Rice 5kg,1450,3,0,Cash,Walk-in
+LM-01401,2026-10-13,Colombo,Groceries,Wheat Flour 1kg,290,1,0,Cash,Walk-in
+LM-01402,2026-10-13,Kandy,Beverages,Bottled Water 1.5L,150,1,0,Card,Member
+LM-01403,2026-10-14,Kandy,Groceries,Sugar 1kg,330,1,0,Card,Walk-in
+LM-01404,2026-10-14,Negombo,Groceries,Samba Rice 5kg,1450,4,0,Cash,Member
+LM-01405,2026-10-14,Kandy,Beverages,Bottled Water 1.5L,150,1,0,Card,Member
+LM-01406,2026-10-15,Colombo,Groceries,Samba Rice 5kg,1450,4,0.1,Online,Walk-in
+LM-01407,2026-10-15,Jaffna,Fresh Produce,Eggs (10 pack),620,3,0,Online,Walk-in
+LM-01408,2026-10-15,Kandy,Groceries,Dhal 1kg,420,3,0,Cash,Walk-in
+LM-01409,2026-10-15,Colombo,Personal Care,Soap Bar,130,2,0,QR Pay,Walk-in
+LM-01410,2026-10-15,Kandy,Personal Care,Soap Bar,130,1,0,Cash,Walk-in
+LM-01411,2026-10-16,Kandy,Household,Laundry Detergent 1kg,690,4,0,Cash,Walk-in
+LM-01412,2026-10-16,Jaffna,Beverages,Ceylon Tea 400g,780,2,0,Cash,Walk-in
+LM-01413,2026-10-16,Jaffna,Beverages,Milk Powder 400g,1150,1,0.05,Cash,Member
+LM-01414,2026-10-16,Kandy,Beverages,Bottled Water 1.5L,150,2,0,QR Pay,Member
+LM-01415,2026-10-17,Jaffna,Groceries,Sugar 1kg,330,2,0.05,Cash,Member
+LM-01416,2026-10-17,Colombo,Personal Care,Soap Bar,130,3,0.1,Cash,Member
+LM-01417,2026-10-17,Kandy,Fresh Produce,Eggs (10 pack),620,4,0.05,Cash,Walk-in
+LM-01418,2026-10-17,Negombo,Personal Care,Shampoo 180ml,650,2,0.1,Cash,Member
+LM-01419,2026-10-17,Negombo,Personal Care,Shampoo 180ml,650,1,0,Card,Walk-in
+LM-01420,2026-10-17,Negombo,Groceries,Samba Rice 5kg,1450,1,0.1,Online,Walk-in
+LM-01421,2026-10-17,Galle,Personal Care,Toothpaste 120g,380,1,0,Online,Walk-in
+LM-01422,2026-10-18,Negombo,Fresh Produce,Eggs (10 pack),620,2,0.05,Card,Member
+LM-01423,2026-10-19,Kandy,Household,Tissue Pack,520,4,0,Card,Walk-in
+LM-01424,2026-10-19,Negombo,Beverages,Bottled Water 1.5L,150,3,0,Online,Walk-in
+LM-01425,2026-10-19,Jaffna,Beverages,Bottled Water 1.5L,150,2,0.05,Cash,Member
+LM-01426,2026-10-19,Jaffna,Beverages,Ceylon Tea 400g,780,3,0,Cash,Member
+LM-01427,2026-10-19,Negombo,Personal Care,Shampoo 180ml,650,3,0,Cash,Walk-in
+LM-01428,2026-10-19,Kandy,Fresh Produce,Bananas 1kg,350,1,0,Cash,Walk-in
+LM-01429,2026-10-20,Kandy,Fresh Produce,Tomatoes 500g,280,1,0,Cash,Walk-in
+LM-01430,2026-10-20,Kandy,Beverages,Bottled Water 1.5L,150,1,0,Cash,Member
+LM-01431,2026-10-20,Kandy,Household,Dish Wash Liquid 500ml,420,2,0.05,QR Pay,Member
+LM-01432,2026-10-20,Kandy,Beverages,Bottled Water 1.5L,150,4,0,QR Pay,Member
+LM-01433,2026-10-20,Negombo,Groceries,Dhal 1kg,420,1,0.1,Cash,Member
+LM-01434,2026-10-20,Colombo,Beverages,Soft Drink 1.5L,360,2,0.05,Card,Member
+LM-01435,2026-10-20,Kandy,Beverages,Ceylon Tea 400g,780,1,0,Cash,Walk-in
+LM-01436,2026-10-20,Negombo,Beverages,Ceylon Tea 400g,780,1,0.05,Online,Member
+LM-01437,2026-10-20,Colombo,Groceries,Coconut Oil 750ml,980,2,0,Online,Member
+LM-01438,2026-10-21,Negombo,Fresh Produce,Eggs (10 pack),620,2,0,Cash,Walk-in
+LM-01439,2026-10-21,Colombo,Groceries,Sugar 1kg,330,1,0,Cash,Member
+LM-01440,2026-10-21,Colombo,Household,Laundry Detergent 1kg,690,1,0,QR Pay,Member
+LM-01441,2026-10-22,Galle,Fresh Produce,Eggs (10 pack),620,1,0,QR Pay,Member
+LM-01442,2026-10-22,Colombo,Groceries,Sugar 1kg,330,1,0.05,Cash,Member
+LM-01443,2026-10-23,Kandy,Fresh Produce,Carrots 500g,230,1,0,Cash,Walk-in
+LM-01444,2026-10-23,Galle,Personal Care,Shampoo 180ml,650,3,0,Cash,Walk-in
+LM-01445,2026-10-23,Galle,Groceries,Wheat Flour 1kg,290,1,0,QR Pay,Walk-in
+LM-01446,2026-10-23,Colombo,Groceries,Samba Rice 5kg,1450,2,0,QR Pay,Walk-in
+LM-01447,2026-10-24,Colombo,Fresh Produce,Tomatoes 500g,280,5,0,Online,Member
+LM-01448,2026-10-24,Colombo,Beverages,Soft Drink 1.5L,360,2,0.05,Card,Member
+LM-01449,2026-10-24,Kandy,Beverages,Soft Drink 1.5L,360,1,0.1,Cash,Member
+LM-01450,2026-10-24,Kandy,Fresh Produce,Tomatoes 500g,280,1,0.1,Card,Walk-in
+LM-01451,2026-10-24,Jaffna,Beverages,Ceylon Tea 400g,780,1,0,QR Pay,Walk-in
+LM-01452,2026-10-24,Galle,Fresh Produce,Bananas 1kg,350,2,0,QR Pay,Member
+LM-01453,2026-10-24,Galle,Household,Dish Wash Liquid 500ml,420,3,0,Cash,Member
+LM-01454,2026-10-24,Colombo,Beverages,Bottled Water 1.5L,150,2,0,Cash,Walk-in
+LM-01455,2026-10-24,Colombo,Groceries,Coconut Oil 750ml,980,1,0.05,Cash,Walk-in
+LM-01456,2026-10-24,Negombo,Groceries,Samba Rice 5kg,1450,1,0.05,Cash,Member
+LM-01457,2026-10-24,Kandy,Groceries,Samba Rice 5kg,1450,1,0,QR Pay,Walk-in
+LM-01458,2026-10-24,Kandy,Beverages,Bottled Water 1.5L,150,1,0.1,Card,Member
+LM-01459,2026-10-24,Galle,Beverages,Soft Drink 1.5L,360,1,0.1,QR Pay,Member
+LM-01460,2026-10-24,Colombo,Fresh Produce,Tomatoes 500g,280,5,0,QR Pay,Walk-in
+LM-01461,2026-10-24,Galle,Beverages,Ceylon Tea 400g,780,1,0.05,Cash,Walk-in
+LM-01462,2026-10-24,Jaffna,Fresh Produce,Tomatoes 500g,280,1,0.05,Cash,Member
+LM-01463,2026-10-25,Colombo,Beverages,Bottled Water 1.5L,150,1,0,QR Pay,Walk-in
+LM-01464,2026-10-25,Kandy,Fresh Produce,Bananas 1kg,350,1,0,QR Pay,Member
+LM-01465,2026-10-26,Colombo,Groceries,Coconut Oil 750ml,980,1,0,QR Pay,Walk-in
+LM-01466,2026-10-26,Kandy,Beverages,Bottled Water 1.5L,150,1,0.05,Cash,Walk-in
+LM-01467,2026-10-26,Colombo,Personal Care,Toothpaste 120g,380,3,0,Card,Walk-in
+LM-01468,2026-10-26,Jaffna,Groceries,Samba Rice 5kg,1450,1,0,Cash,Walk-in
+LM-01469,2026-10-26,Jaffna,Groceries,Dhal 1kg,420,4,0,Card,Walk-in
+LM-01470,2026-10-26,Colombo,Groceries,Samba Rice 5kg,1450,1,0,Cash,Walk-in
+LM-01471,2026-10-26,Colombo,Fresh Produce,Bananas 1kg,350,1,0,Cash,Member
+LM-01472,2026-10-27,Jaffna,Personal Care,Toothpaste 120g,380,2,0,Cash,Walk-in
+LM-01473,2026-10-27,Kandy,Beverages,Soft Drink 1.5L,360,2,0,QR Pay,Walk-in
+LM-01474,2026-10-27,Kandy,Groceries,Wheat Flour 1kg,290,1,0,Cash,Walk-in
+LM-01475,2026-10-27,Galle,Beverages,Bottled Water 1.5L,150,1,0,QR Pay,Member
+LM-01476,2026-10-27,Kandy,Fresh Produce,Tomatoes 500g,280,7,0,Card,Walk-in
+LM-01477,2026-10-27,Negombo,Beverages,Milk Powder 400g,1150,3,0,Cash,Walk-in
+LM-01478,2026-10-28,Colombo,Groceries,Wheat Flour 1kg,290,2,0,QR Pay,Walk-in
+LM-01479,2026-10-28,Kandy,Beverages,Soft Drink 1.5L,360,3,0.05,Card,Member
+LM-01480,2026-10-28,Jaffna,Household,Tissue Pack,520,3,0.1,Card,Member
+LM-01481,2026-10-28,Kandy,Groceries,Dhal 1kg,420,1,0,Card,Member
+LM-01482,2026-10-29,Kandy,Fresh Produce,Bananas 1kg,350,2,0,Cash,Walk-in
+LM-01483,2026-10-29,Jaffna,Groceries,Wheat Flour 1kg,290,1,0,Card,Member
+LM-01484,2026-10-29,Colombo,Groceries,Coconut Oil 750ml,980,2,0,Cash,Walk-in
+LM-01485,2026-10-30,Kandy,Groceries,Wheat Flour 1kg,290,1,0,QR Pay,Walk-in
+LM-01486,2026-10-30,Jaffna,Household,Laundry Detergent 1kg,690,1,0.05,Card,Member
+LM-01487,2026-10-30,Colombo,Personal Care,Shampoo 180ml,650,3,0,QR Pay,Walk-in
+LM-01488,2026-10-30,Colombo,Personal Care,Soap Bar,130,2,0.1,Cash,Member
+LM-01489,2026-10-30,Kandy,Fresh Produce,Eggs (10 pack),620,1,0,Card,Walk-in
+LM-01490,2026-10-30,Jaffna,Fresh Produce,Carrots 500g,230,2,0,QR Pay,Member
+LM-01491,2026-10-31,Jaffna,Beverages,Milk Powder 400g,1150,1,0,Card,Member
+LM-01492,2026-10-31,Colombo,Groceries,Wheat Flour 1kg,290,1,0,Card,Walk-in
+LM-01493,2026-10-31,Colombo,Personal Care,Toothpaste 120g,380,1,0,Cash,Member
+LM-01494,2026-10-31,Colombo,Beverages,Soft Drink 1.5L,360,1,0.05,Cash,Walk-in
+LM-01495,2026-10-31,Jaffna,Beverages,Soft Drink 1.5L,360,1,0.1,Online,Member
+LM-01496,2026-10-31,Negombo,Groceries,Dhal 1kg,420,1,0.1,Cash,Member
+LM-01497,2026-10-31,Galle,Fresh Produce,Tomatoes 500g,280,1,0.05,Card,Member
+LM-01498,2026-10-31,Colombo,Groceries,Dhal 1kg,420,1,0,Cash,Member
+LM-01499,2026-10-31,Kandy,Personal Care,Soap Bar,130,2,0,Card,Walk-in
+LM-01500,2026-10-31,Colombo,Fresh Produce,Bananas 1kg,350,4,0,Cash,Member
