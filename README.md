@@ -4,6 +4,12 @@ A small end-to-end analytics project built around sales data for a fictional Sri
 
 > **Data note:** the dataset is synthetic (generated for this portfolio, not real company data). 1,500 orders, 5 branches, 5 product categories, January to October 2026, all values in Sri Lankan Rupees (LKR).
 
+## Power BI Dashboard
+![Lanka Mart Sales Dashboard](Dashboard.png)
+
+**Tools:** Excel (data cleaning), Power BI (data model, DAX measures, interactive dashboard)
+**Download:** open `Lanka_Mart_Sales.pbix` in Power BI Desktop to explore it interactively.
+
 ## What is in this repo
 
 ```
